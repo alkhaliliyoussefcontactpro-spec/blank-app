@@ -1,7 +1,7 @@
 {
  "season": "20262027",
  "gameType": 2,
- "collectedUTC": "2026-12-14T14:17:56+00:00",
+ "collectedUTC": "2026-12-15T14:06:26+00:00",
  "teams": {
   "ANA": {
    "id": 24,
@@ -14,46 +14,46 @@
     "all": {
      "shots": 931,
      "shotsRank": 12,
-     "shotsLeagueAvg": 906.0625,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1386,
      "shootingPctgRank": 2,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 129,
      "goalsRank": 3,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 264,
-     "shotsRank": 12,
-     "shotsLeagueAvg": 256.5938,
+     "shotsRank": 14,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.25,
      "shootingPctgRank": 2,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 66,
      "goalsRank": 2,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 197,
-     "shotsRank": 12,
-     "shotsLeagueAvg": 183.9688,
+     "shotsRank": 14,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0355,
      "shootingPctgRank": 20,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 7,
      "goalsRank": 17,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 241,
      "shotsRank": 26,
-     "shotsLeagueAvg": 266.4375,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1328,
      "shootingPctgRank": 11,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 32,
      "goalsRank": 17,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -133,13 +133,13 @@
      "sog": 55,
      "goals": 6,
      "shootingPctg": 0.1091,
-     "shotsRank": 4
+     "shotsRank": 5
     },
     "R Circle": {
      "sog": 75,
      "goals": 13,
      "shootingPctg": 0.1733,
-     "shotsRank": 26
+     "shotsRank": 27
     },
     "R Corner": {
      "sog": 4,
@@ -151,7 +151,7 @@
      "sog": 26,
      "goals": 6,
      "shootingPctg": 0.2308,
-     "shotsRank": 7
+     "shotsRank": 8
     },
     "R Point": {
      "sog": 71,
@@ -164,46 +164,46 @@
     "all": {
      "offensiveZonePctg": 0.4057215,
      "offensiveZoneRank": 22,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1854418,
      "neutralZoneRank": 1,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4088367,
      "defensiveZoneRank": 13,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4031247,
      "offensiveZoneRank": 22,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1914335,
      "neutralZoneRank": 1,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4054418,
-     "defensiveZoneRank": 12,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneRank": 13,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5775564,
-     "offensiveZoneRank": 21,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneRank": 22,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1466823,
      "neutralZoneRank": 14,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2757612,
      "defensiveZoneRank": 20,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2756629,
      "offensiveZoneRank": 10,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1607508,
      "neutralZoneRank": 3,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5635863,
      "defensiveZoneRank": 4,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -220,7 +220,7 @@
     "burstsOver20": {
      "value": 839,
      "rank": 6,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 49,
@@ -234,15 +234,15 @@
     },
     "total": {
      "value": 2571.4693,
-     "rank": 4,
-     "leagueAvg": 2423.7393
+     "rank": 6,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": 2.885714,
+    "shotAttemptDifferential": 2.857143,
     "shotAttemptDifferentialRank": 7,
-    "sogDifferential": 0.971429,
-    "sogDifferentialRank": 12
+    "sogDifferential": 0.914286,
+    "sogDifferentialRank": 13
    },
    "last10": [
     {
@@ -326,48 +326,48 @@
    "points": 37,
    "shots": {
     "all": {
-     "shots": 858,
-     "shotsRank": 23,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.1282,
-     "shootingPctgRank": 6,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shots": 857,
+     "shotsRank": 25,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.1284,
+     "shootingPctgRank": 5,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 110,
-     "goalsRank": 11,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 12,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 238,
-     "shotsRank": 24,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.2353,
+     "shots": 237,
+     "shotsRank": 26,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.2363,
      "shootingPctgRank": 5,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 56,
-     "goalsRank": 10,
-     "goalsLeagueAvg": 51.6875
+     "goalsRank": 11,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 155,
-     "shotsRank": 27,
-     "shotsLeagueAvg": 183.9688,
+     "shotsRank": 28,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0323,
-     "shootingPctgRank": 21,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgRank": 22,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 5,
-     "goalsRank": 24,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 25,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 267,
-     "shotsRank": 16,
-     "shotsLeagueAvg": 266.4375,
+     "shotsRank": 17,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1461,
      "shootingPctgRank": 2,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 39,
-     "goalsRank": 5,
-     "goalsLeagueAvg": 32.625
+     "goalsRank": 6,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -393,7 +393,7 @@
      "sog": 26,
      "goals": 10,
      "shootingPctg": 0.3846,
-     "shotsRank": 25
+     "shotsRank": 26
     },
     "High Slot": {
      "sog": 93,
@@ -426,10 +426,10 @@
      "shotsRank": 30
     },
     "Low Slot": {
-     "sog": 212,
+     "sog": 211,
      "goals": 46,
-     "shootingPctg": 0.217,
-     "shotsRank": 20
+     "shootingPctg": 0.218,
+     "shotsRank": 22
     },
     "Offensive Neutral Zone": {
      "sog": 14,
@@ -453,7 +453,7 @@
      "sog": 84,
      "goals": 9,
      "shootingPctg": 0.1071,
-     "shotsRank": 20
+     "shotsRank": 22
     },
     "R Corner": {
      "sog": 1,
@@ -478,46 +478,46 @@
     "all": {
      "offensiveZonePctg": 0.3906944,
      "offensiveZoneRank": 31,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1854046,
      "neutralZoneRank": 2,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.423901,
      "defensiveZoneRank": 28,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.3898253,
      "offensiveZoneRank": 31,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1910678,
      "neutralZoneRank": 2,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4191069,
      "defensiveZoneRank": 28,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.54447,
      "offensiveZoneRank": 32,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.167005,
      "neutralZoneRank": 1,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.288525,
      "defensiveZoneRank": 29,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.259492,
      "offensiveZoneRank": 21,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1499101,
-     "neutralZoneRank": 11,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneRank": 12,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5905979,
      "defensiveZoneRank": 18,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -533,8 +533,8 @@
     },
     "burstsOver20": {
      "value": 590,
-     "rank": 27,
-     "leagueAvg": 737
+     "rank": 28,
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 17,
@@ -549,13 +549,13 @@
     "total": {
      "value": 2325.3378,
      "rank": 26,
-     "leagueAvg": 2423.7393
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
     "shotAttemptDifferential": -4.28125,
     "shotAttemptDifferentialRank": 25,
-    "sogDifferential": -1.59375,
+    "sogDifferential": -1.625,
     "sogDifferentialRank": 19
    },
    "last10": [
@@ -633,55 +633,55 @@
   },
   "BUF": {
    "id": 7,
-   "gamesPlayed": 32,
-   "wins": 14,
+   "gamesPlayed": 33,
+   "wins": 15,
    "losses": 13,
    "otLosses": 5,
-   "points": 33,
+   "points": 35,
    "shots": {
     "all": {
-     "shots": 865,
-     "shotsRank": 22,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.1156,
+     "shots": 884,
+     "shotsRank": 20,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.1176,
      "shootingPctgRank": 15,
-     "shootingPctgLeagueAvg": 0.1148,
-     "goals": 100,
-     "goalsRank": 18,
-     "goalsLeagueAvg": 104.0313
+     "shootingPctgLeagueAvg": 0.1149,
+     "goals": 104,
+     "goalsRank": 16,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 249,
+     "shots": 253,
      "shotsRank": 19,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.1807,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.1779,
      "shootingPctgRank": 26,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 45,
      "goalsRank": 24,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
-     "shots": 163,
+     "shots": 169,
      "shotsRank": 23,
-     "shotsLeagueAvg": 183.9688,
-     "shootingPctg": 0.0491,
-     "shootingPctgRank": 8,
-     "shootingPctgLeagueAvg": 0.0389,
-     "goals": 8,
-     "goalsRank": 8,
-     "goalsLeagueAvg": 7.1563
+     "shotsLeagueAvg": 185.7188,
+     "shootingPctg": 0.0533,
+     "shootingPctgRank": 6,
+     "shootingPctgLeagueAvg": 0.0397,
+     "goals": 9,
+     "goalsRank": 7,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 274,
-     "shotsRank": 10,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.1387,
-     "shootingPctgRank": 7,
-     "shootingPctgLeagueAvg": 0.1224,
-     "goals": 38,
-     "goalsRank": 6,
-     "goalsLeagueAvg": 32.625
+     "shots": 279,
+     "shotsRank": 11,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.1434,
+     "shootingPctgRank": 3,
+     "shootingPctgLeagueAvg": 0.1227,
+     "goals": 40,
+     "goalsRank": 4,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -692,34 +692,34 @@
      "shotsRank": 14
     },
     "Beyond Red Line": {
-     "sog": 20,
+     "sog": 21,
      "goals": 1,
-     "shootingPctg": 0.05,
+     "shootingPctg": 0.0476,
      "shotsRank": 28
     },
     "Center Point": {
-     "sog": 67,
-     "goals": 7,
-     "shootingPctg": 0.1045,
-     "shotsRank": 15
+     "sog": 70,
+     "goals": 8,
+     "shootingPctg": 0.1143,
+     "shotsRank": 13
     },
     "Crease": {
-     "sog": 38,
+     "sog": 39,
      "goals": 11,
-     "shootingPctg": 0.2895,
-     "shotsRank": 6
+     "shootingPctg": 0.2821,
+     "shotsRank": 5
     },
     "High Slot": {
-     "sog": 75,
-     "goals": 17,
-     "shootingPctg": 0.2267,
+     "sog": 77,
+     "goals": 18,
+     "shootingPctg": 0.2338,
      "shotsRank": 25
     },
     "L Circle": {
-     "sog": 101,
-     "goals": 11,
-     "shootingPctg": 0.1089,
-     "shotsRank": 7
+     "sog": 104,
+     "goals": 12,
+     "shootingPctg": 0.1154,
+     "shotsRank": 6
     },
     "L Corner": {
      "sog": 1,
@@ -731,18 +731,18 @@
      "sog": 27,
      "goals": 3,
      "shootingPctg": 0.1111,
-     "shotsRank": 8
+     "shotsRank": 9
     },
     "L Point": {
-     "sog": 39,
+     "sog": 41,
      "goals": 1,
-     "shootingPctg": 0.0256,
-     "shotsRank": 31
+     "shootingPctg": 0.0244,
+     "shotsRank": 30
     },
     "Low Slot": {
-     "sog": 211,
+     "sog": 214,
      "goals": 34,
-     "shootingPctg": 0.1611,
+     "shootingPctg": 0.1589,
      "shotsRank": 21
     },
     "Offensive Neutral Zone": {
@@ -758,10 +758,10 @@
      "shotsRank": 27
     },
     "Outside R": {
-     "sog": 45,
+     "sog": 47,
      "goals": 2,
-     "shootingPctg": 0.0444,
-     "shotsRank": 20
+     "shootingPctg": 0.0426,
+     "shotsRank": 18
     },
     "R Circle": {
      "sog": 98,
@@ -776,67 +776,67 @@
      "shotsRank": 5
     },
     "R Net Side": {
-     "sog": 23,
-     "goals": 1,
-     "shootingPctg": 0.0435,
-     "shotsRank": 12
+     "sog": 24,
+     "goals": 2,
+     "shootingPctg": 0.0833,
+     "shotsRank": 11
     },
     "R Point": {
-     "sog": 57,
+     "sog": 58,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 15
+     "shotsRank": 16
     }
    },
    "zones": {
     "all": {
-     "offensiveZonePctg": 0.4092723,
-     "offensiveZoneRank": 19,
-     "offensiveZoneLeagueAvg": 0.4165464,
-     "neutralZonePctg": 0.1807171,
-     "neutralZoneRank": 9,
-     "neutralZoneLeagueAvg": 0.1669071,
-     "defensiveZonePctg": 0.4100106,
-     "defensiveZoneRank": 15,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "offensiveZonePctg": 0.4097264,
+     "offensiveZoneRank": 17,
+     "offensiveZoneLeagueAvg": 0.416204,
+     "neutralZonePctg": 0.1812228,
+     "neutralZoneRank": 7,
+     "neutralZoneLeagueAvg": 0.1675921,
+     "defensiveZonePctg": 0.4090507,
+     "defensiveZoneRank": 14,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
-     "offensiveZonePctg": 0.4077332,
-     "offensiveZoneRank": 18,
-     "offensiveZoneLeagueAvg": 0.4146198,
-     "neutralZonePctg": 0.1866176,
-     "neutralZoneRank": 11,
-     "neutralZoneLeagueAvg": 0.1707604,
-     "defensiveZonePctg": 0.4056492,
-     "defensiveZoneRank": 13,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "offensiveZonePctg": 0.4078744,
+     "offensiveZoneRank": 17,
+     "offensiveZoneLeagueAvg": 0.4137919,
+     "neutralZonePctg": 0.1871168,
+     "neutralZoneRank": 9,
+     "neutralZoneLeagueAvg": 0.1724161,
+     "defensiveZonePctg": 0.4050088,
+     "defensiveZoneRank": 11,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
-     "offensiveZonePctg": 0.5771649,
-     "offensiveZoneRank": 22,
-     "offensiveZoneLeagueAvg": 0.5087829,
-     "neutralZonePctg": 0.1564858,
-     "neutralZoneRank": 5,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.2663492,
-     "defensiveZoneRank": 17,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "offensiveZonePctg": 0.5786469,
+     "offensiveZoneRank": 21,
+     "offensiveZoneLeagueAvg": 0.6079296,
+     "neutralZonePctg": 0.1584335,
+     "neutralZoneRank": 2,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.2629196,
+     "defensiveZoneRank": 15,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
-     "offensiveZonePctg": 0.2515078,
-     "offensiveZoneRank": 26,
-     "offensiveZoneLeagueAvg": 0.3425384,
-     "neutralZonePctg": 0.1416737,
-     "neutralZoneRank": 18,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.6068185,
+     "offensiveZonePctg": 0.2539592,
+     "offensiveZoneRank": 24,
+     "offensiveZoneLeagueAvg": 0.2584317,
+     "neutralZonePctg": 0.1425313,
+     "neutralZoneRank": 17,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.6035095,
      "defensiveZoneRank": 25,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
     "shotAttemptsOver90": {
-     "value": 39,
+     "value": 40,
      "rank": 1,
      "leagueAvg": null
     },
@@ -846,12 +846,12 @@
      "leagueAvg": 156.5992
     },
     "burstsOver20": {
-     "value": 1018,
+     "value": 1046,
      "rank": 2,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
-     "value": 58,
+     "value": 60,
      "rank": 3,
      "leagueAvg": null
     },
@@ -861,25 +861,18 @@
      "leagueAvg": 37.7399
     },
     "total": {
-     "value": 2380.5905,
-     "rank": 21,
-     "leagueAvg": 2423.7393
+     "value": 2454.6508,
+     "rank": 16,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": -0.5625,
-    "shotAttemptDifferentialRank": 17,
-    "sogDifferential": -0.59375,
+    "shotAttemptDifferential": -0.181818,
+    "shotAttemptDifferentialRank": 16,
+    "sogDifferential": -0.636364,
     "sogDifferentialRank": 16
    },
    "last10": [
-    {
-     "id": "2026020361",
-     "date": "2026-11-21",
-     "home": "FLA",
-     "away": "BUF",
-     "km": 72.2625
-    },
     {
      "id": "2026020374",
      "date": "2026-11-22",
@@ -942,6 +935,13 @@
      "home": "BUF",
      "away": "ANA",
      "km": 75.1813
+    },
+    {
+     "id": "2026020531",
+     "date": "2026-12-14",
+     "home": "OTT",
+     "away": "BUF",
+     "km": 74.0637
     }
    ]
   },
@@ -956,46 +956,46 @@
     "all": {
      "shots": 1096,
      "shotsRank": 1,
-     "shotsLeagueAvg": 906.0625,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1186,
      "shootingPctgRank": 12,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 130,
      "goalsRank": 2,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 313,
      "shotsRank": 1,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.1949,
-     "shootingPctgRank": 20,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgRank": 19,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 61,
      "goalsRank": 6,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 203,
      "shotsRank": 9,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0493,
-     "shootingPctgRank": 7,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgRank": 9,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 10,
      "goalsRank": 4,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 347,
      "shotsRank": 1,
-     "shotsLeagueAvg": 266.4375,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1412,
      "shootingPctgRank": 5,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 49,
      "goalsRank": 1,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -1009,7 +1009,7 @@
      "sog": 28,
      "goals": 1,
      "shootingPctg": 0.0357,
-     "shotsRank": 14
+     "shotsRank": 15
     },
     "Center Point": {
      "sog": 61,
@@ -1099,53 +1099,53 @@
      "sog": 53,
      "goals": 1,
      "shootingPctg": 0.0189,
-     "shotsRank": 19
+     "shotsRank": 20
     }
    },
    "zones": {
     "all": {
      "offensiveZonePctg": 0.4586116,
      "offensiveZoneRank": 1,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1791804,
      "neutralZoneRank": 17,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.362208,
      "defensiveZoneRank": 1,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4531336,
      "offensiveZoneRank": 1,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1876752,
-     "neutralZoneRank": 6,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneRank": 7,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.3591912,
      "defensiveZoneRank": 1,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.6264291,
      "offensiveZoneRank": 1,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1227082,
      "neutralZoneRank": 32,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2508628,
-     "defensiveZoneRank": 6,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneRank": 5,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.3216848,
      "offensiveZoneRank": 1,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.157816,
-     "neutralZoneRank": 6,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneRank": 5,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5204992,
      "defensiveZoneRank": 1,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -1161,12 +1161,12 @@
     },
     "burstsOver20": {
      "value": 744,
-     "rank": 15,
-     "leagueAvg": 737
+     "rank": 16,
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 37,
-     "rank": 14,
+     "rank": 15,
      "leagueAvg": null
     },
     "speedMax": {
@@ -1177,13 +1177,13 @@
     "total": {
      "value": 2339.3631,
      "rank": 25,
-     "leagueAvg": 2423.7393
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": 21.28125,
+    "shotAttemptDifferential": 21.3125,
     "shotAttemptDifferentialRank": 1,
-    "sogDifferential": 11.65625,
+    "sogDifferential": 11.6875,
     "sogDifferentialRank": 1
    },
    "last10": [
@@ -1268,48 +1268,48 @@
    "points": 29,
    "shots": {
     "all": {
-     "shots": 824,
-     "shotsRank": 27,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.0947,
+     "shots": 825,
+     "shotsRank": 28,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.0945,
      "shootingPctgRank": 30,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 78,
      "goalsRank": 32,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 219,
-     "shotsRank": 29,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.1598,
+     "shots": 220,
+     "shotsRank": 30,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.1591,
      "shootingPctgRank": 30,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 35,
      "goalsRank": 32,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 174,
-     "shotsRank": 20,
-     "shotsLeagueAvg": 183.9688,
+     "shotsRank": 21,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0172,
      "shootingPctgRank": 30,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 3,
      "goalsRank": 30,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 244,
      "shotsRank": 25,
-     "shotsLeagueAvg": 266.4375,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1189,
-     "shootingPctgRank": 22,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgRank": 21,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 29,
-     "goalsRank": 21,
-     "goalsLeagueAvg": 32.625
+     "goalsRank": 22,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -1323,7 +1323,7 @@
      "sog": 20,
      "goals": 1,
      "shootingPctg": 0.05,
-     "shotsRank": 28
+     "shotsRank": 29
     },
     "Center Point": {
      "sog": 62,
@@ -1335,13 +1335,13 @@
      "sog": 27,
      "goals": 8,
      "shootingPctg": 0.2963,
-     "shotsRank": 23
+     "shotsRank": 24
     },
     "High Slot": {
      "sog": 89,
      "goals": 10,
      "shootingPctg": 0.1124,
-     "shotsRank": 15
+     "shotsRank": 16
     },
     "L Circle": {
      "sog": 82,
@@ -1364,13 +1364,13 @@
      "sog": 64,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 10
+     "shotsRank": 11
     },
     "Low Slot": {
-     "sog": 192,
+     "sog": 193,
      "goals": 27,
-     "shootingPctg": 0.1406,
-     "shotsRank": 29
+     "shootingPctg": 0.1399,
+     "shotsRank": 30
     },
     "Offensive Neutral Zone": {
      "sog": 17,
@@ -1394,7 +1394,7 @@
      "sog": 73,
      "goals": 7,
      "shootingPctg": 0.0959,
-     "shotsRank": 29
+     "shotsRank": 30
     },
     "R Corner": {
      "sog": 1,
@@ -1406,7 +1406,7 @@
      "sog": 23,
      "goals": 1,
      "shootingPctg": 0.0435,
-     "shotsRank": 12
+     "shotsRank": 14
     },
     "R Point": {
      "sog": 48,
@@ -1418,47 +1418,47 @@
    "zones": {
     "all": {
      "offensiveZonePctg": 0.4112477,
-     "offensiveZoneRank": 15,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneRank": 14,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1791999,
      "neutralZoneRank": 16,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4095524,
-     "defensiveZoneRank": 14,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneRank": 15,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4077917,
-     "offensiveZoneRank": 17,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneRank": 18,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1851757,
      "neutralZoneRank": 20,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4070326,
      "defensiveZoneRank": 15,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5976199,
-     "offensiveZoneRank": 12,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneRank": 11,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1441207,
      "neutralZoneRank": 18,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2582594,
      "defensiveZoneRank": 10,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2764139,
      "offensiveZoneRank": 9,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1422219,
-     "neutralZoneRank": 17,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneRank": 18,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5813642,
-     "defensiveZoneRank": 11,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneRank": 10,
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -1474,8 +1474,8 @@
     },
     "burstsOver20": {
      "value": 558,
-     "rank": 30,
-     "leagueAvg": 737
+     "rank": 31,
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 17,
@@ -1490,7 +1490,7 @@
     "total": {
      "value": 2279.5226,
      "rank": 29,
-     "leagueAvg": 2423.7393
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
@@ -1582,47 +1582,47 @@
    "shots": {
     "all": {
      "shots": 946,
-     "shotsRank": 8,
-     "shotsLeagueAvg": 906.0625,
+     "shotsRank": 10,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.0899,
      "shootingPctgRank": 31,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 85,
      "goalsRank": 29,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 249,
-     "shotsRank": 19,
-     "shotsLeagueAvg": 256.5938,
+     "shotsRank": 20,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.1526,
      "shootingPctgRank": 32,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 38,
      "goalsRank": 30,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 205,
      "shotsRank": 7,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0195,
      "shootingPctgRank": 29,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 4,
      "goalsRank": 27,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 284,
-     "shotsRank": 7,
-     "shotsLeagueAvg": 266.4375,
+     "shotsRank": 8,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1232,
      "shootingPctgRank": 19,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 35,
      "goalsRank": 10,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -1648,19 +1648,19 @@
      "sog": 38,
      "goals": 10,
      "shootingPctg": 0.2632,
-     "shotsRank": 6
+     "shotsRank": 7
     },
     "High Slot": {
      "sog": 111,
      "goals": 15,
      "shootingPctg": 0.1351,
-     "shotsRank": 3
+     "shotsRank": 4
     },
     "L Circle": {
      "sog": 101,
      "goals": 10,
      "shootingPctg": 0.099,
-     "shotsRank": 7
+     "shotsRank": 8
     },
     "L Corner": {
      "sog": 4,
@@ -1672,19 +1672,19 @@
      "sog": 29,
      "goals": 4,
      "shootingPctg": 0.1379,
-     "shotsRank": 6
+     "shotsRank": 7
     },
     "L Point": {
      "sog": 75,
      "goals": 1,
      "shootingPctg": 0.0133,
-     "shotsRank": 2
+     "shotsRank": 3
     },
     "Low Slot": {
      "sog": 211,
      "goals": 28,
      "shootingPctg": 0.1327,
-     "shotsRank": 21
+     "shotsRank": 22
     },
     "Offensive Neutral Zone": {
      "sog": 31,
@@ -1696,7 +1696,7 @@
      "sog": 48,
      "goals": 3,
      "shootingPctg": 0.0625,
-     "shotsRank": 14
+     "shotsRank": 15
     },
     "Outside R": {
      "sog": 37,
@@ -1708,7 +1708,7 @@
      "sog": 72,
      "goals": 10,
      "shootingPctg": 0.1389,
-     "shotsRank": 30
+     "shotsRank": 31
     },
     "R Corner": {
      "sog": 2,
@@ -1726,59 +1726,59 @@
      "sog": 53,
      "goals": 1,
      "shootingPctg": 0.0189,
-     "shotsRank": 19
+     "shotsRank": 20
     }
    },
    "zones": {
     "all": {
      "offensiveZonePctg": 0.4011872,
      "offensiveZoneRank": 27,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1811531,
-     "neutralZoneRank": 7,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneRank": 8,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4176598,
      "defensiveZoneRank": 26,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4017804,
      "offensiveZoneRank": 23,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1871761,
      "neutralZoneRank": 8,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4110434,
-     "defensiveZoneRank": 22,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneRank": 21,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5736528,
      "offensiveZoneRank": 24,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1467598,
      "neutralZoneRank": 13,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2795874,
-     "defensiveZoneRank": 24,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneRank": 23,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2616708,
      "offensiveZoneRank": 19,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1483299,
      "neutralZoneRank": 13,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5899994,
      "defensiveZoneRank": 17,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
     "shotAttemptsOver90": {
      "value": 13,
-     "rank": 23,
+     "rank": 24,
      "leagueAvg": null
     },
     "topShotSpeed": {
@@ -1789,11 +1789,11 @@
     "burstsOver20": {
      "value": 698,
      "rank": 21,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 29,
-     "rank": 20,
+     "rank": 21,
      "leagueAvg": null
     },
     "speedMax": {
@@ -1803,15 +1803,15 @@
     },
     "total": {
      "value": 2508.9333,
-     "rank": 8,
-     "leagueAvg": 2423.7393
+     "rank": 11,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
     "shotAttemptDifferential": -4.352941,
-    "shotAttemptDifferentialRank": 26,
+    "shotAttemptDifferentialRank": 27,
     "sogDifferential": -2.147059,
-    "sogDifferentialRank": 25
+    "sogDifferentialRank": 23
    },
    "last10": [
     {
@@ -1897,46 +1897,46 @@
     "all": {
      "shots": 764,
      "shotsRank": 31,
-     "shotsLeagueAvg": 906.0625,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1086,
      "shootingPctgRank": 23,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 83,
      "goalsRank": 30,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 199,
      "shotsRank": 31,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.2161,
      "shootingPctgRank": 8,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 43,
      "goalsRank": 28,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 133,
      "shotsRank": 32,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.015,
      "shootingPctgRank": 32,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 2,
      "goalsRank": 32,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 234,
-     "shotsRank": 28,
-     "shotsLeagueAvg": 266.4375,
+     "shotsRank": 30,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1282,
      "shootingPctgRank": 16,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 30,
      "goalsRank": 20,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -2010,13 +2010,13 @@
      "sog": 48,
      "goals": 1,
      "shootingPctg": 0.0208,
-     "shotsRank": 14
+     "shotsRank": 15
     },
     "Outside R": {
      "sog": 55,
      "goals": 2,
      "shootingPctg": 0.0364,
-     "shotsRank": 4
+     "shotsRank": 5
     },
     "R Circle": {
      "sog": 80,
@@ -2034,7 +2034,7 @@
      "sog": 25,
      "goals": 3,
      "shootingPctg": 0.12,
-     "shotsRank": 8
+     "shotsRank": 9
     },
     "R Point": {
      "sog": 35,
@@ -2047,46 +2047,46 @@
     "all": {
      "offensiveZonePctg": 0.3935647,
      "offensiveZoneRank": 30,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1814532,
      "neutralZoneRank": 6,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4249821,
      "defensiveZoneRank": 29,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.3915226,
      "offensiveZoneRank": 28,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1866468,
-     "neutralZoneRank": 10,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneRank": 11,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4218307,
      "defensiveZoneRank": 29,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5539659,
      "offensiveZoneRank": 29,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1483664,
      "neutralZoneRank": 12,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2976677,
      "defensiveZoneRank": 32,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2772047,
      "offensiveZoneRank": 8,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1578809,
-     "neutralZoneRank": 5,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneRank": 4,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5649144,
      "defensiveZoneRank": 5,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -2103,11 +2103,11 @@
     "burstsOver20": {
      "value": 723,
      "rank": 20,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 28,
-     "rank": 22,
+     "rank": 23,
      "leagueAvg": null
     },
     "speedMax": {
@@ -2117,12 +2117,12 @@
     },
     "total": {
      "value": 2478.2226,
-     "rank": 13,
-     "leagueAvg": 2423.7393
+     "rank": 15,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": -10.676471,
+    "shotAttemptDifferential": -10.647059,
     "shotAttemptDifferentialRank": 31,
     "sogDifferential": -7.823529,
     "sogDifferentialRank": 32
@@ -2202,55 +2202,55 @@
   },
   "COL": {
    "id": 21,
-   "gamesPlayed": 32,
+   "gamesPlayed": 33,
    "wins": 20,
    "losses": 9,
-   "otLosses": 3,
-   "points": 43,
+   "otLosses": 4,
+   "points": 44,
    "shots": {
     "all": {
-     "shots": 998,
+     "shots": 1020,
      "shotsRank": 4,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.1222,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.1216,
      "shootingPctgRank": 10,
-     "shootingPctgLeagueAvg": 0.1148,
-     "goals": 122,
-     "goalsRank": 6,
-     "goalsLeagueAvg": 104.0313
+     "shootingPctgLeagueAvg": 0.1149,
+     "goals": 124,
+     "goalsRank": 5,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 263,
-     "shotsRank": 14,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.2205,
+     "shots": 267,
+     "shotsRank": 12,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.2172,
      "shootingPctgRank": 7,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 58,
      "goalsRank": 9,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
-     "shots": 245,
+     "shots": 250,
      "shotsRank": 1,
-     "shotsLeagueAvg": 183.9688,
-     "shootingPctg": 0.0286,
-     "shootingPctgRank": 25,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shotsLeagueAvg": 185.7188,
+     "shootingPctg": 0.028,
+     "shootingPctgRank": 26,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 7,
      "goalsRank": 17,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 299,
-     "shotsRank": 5,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.1338,
-     "shootingPctgRank": 10,
-     "shootingPctgLeagueAvg": 0.1224,
-     "goals": 40,
+     "shots": 306,
+     "shotsRank": 3,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.1373,
+     "shootingPctgRank": 8,
+     "shootingPctgLeagueAvg": 0.1227,
+     "goals": 42,
      "goalsRank": 3,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -2261,33 +2261,33 @@
      "shotsRank": 31
     },
     "Beyond Red Line": {
-     "sog": 28,
+     "sog": 29,
      "goals": 2,
-     "shootingPctg": 0.0714,
-     "shotsRank": 14
+     "shootingPctg": 0.069,
+     "shotsRank": 13
     },
     "Center Point": {
-     "sog": 94,
+     "sog": 96,
      "goals": 3,
-     "shootingPctg": 0.0319,
+     "shootingPctg": 0.0313,
      "shotsRank": 1
     },
     "Crease": {
      "sog": 27,
      "goals": 7,
      "shootingPctg": 0.2593,
-     "shotsRank": 23
+     "shotsRank": 24
     },
     "High Slot": {
-     "sog": 116,
-     "goals": 14,
-     "shootingPctg": 0.1207,
+     "sog": 121,
+     "goals": 15,
+     "shootingPctg": 0.124,
      "shotsRank": 2
     },
     "L Circle": {
-     "sog": 98,
+     "sog": 99,
      "goals": 14,
-     "shootingPctg": 0.1429,
+     "shootingPctg": 0.1414,
      "shotsRank": 10
     },
     "L Corner": {
@@ -2297,10 +2297,10 @@
      "shotsRank": 15
     },
     "L Net Side": {
-     "sog": 25,
+     "sog": 26,
      "goals": 4,
-     "shootingPctg": 0.16,
-     "shotsRank": 13
+     "shootingPctg": 0.1538,
+     "shotsRank": 10
     },
     "L Point": {
      "sog": 70,
@@ -2309,34 +2309,34 @@
      "shotsRank": 4
     },
     "Low Slot": {
-     "sog": 236,
+     "sog": 240,
      "goals": 51,
-     "shootingPctg": 0.2161,
-     "shotsRank": 10
+     "shootingPctg": 0.2125,
+     "shotsRank": 9
     },
     "Offensive Neutral Zone": {
-     "sog": 18,
+     "sog": 20,
      "goals": 1,
-     "shootingPctg": 0.0556,
-     "shotsRank": 17
-    },
-    "Outside L": {
-     "sog": 49,
-     "goals": 3,
-     "shootingPctg": 0.0612,
+     "shootingPctg": 0.05,
      "shotsRank": 12
     },
-    "Outside R": {
-     "sog": 51,
+    "Outside L": {
+     "sog": 50,
      "goals": 3,
-     "shootingPctg": 0.0588,
+     "shootingPctg": 0.06,
      "shotsRank": 13
     },
+    "Outside R": {
+     "sog": 52,
+     "goals": 3,
+     "shootingPctg": 0.0577,
+     "shotsRank": 11
+    },
     "R Circle": {
-     "sog": 85,
-     "goals": 12,
-     "shootingPctg": 0.1412,
-     "shotsRank": 19
+     "sog": 86,
+     "goals": 13,
+     "shootingPctg": 0.1512,
+     "shotsRank": 18
     },
     "R Corner": {
      "sog": 0,
@@ -2350,61 +2350,61 @@
      "shotsRank": 27
     },
     "R Point": {
-     "sog": 81,
+     "sog": 84,
      "goals": 1,
-     "shootingPctg": 0.0123,
+     "shootingPctg": 0.0119,
      "shotsRank": 1
     }
    },
    "zones": {
     "all": {
-     "offensiveZonePctg": 0.4231347,
+     "offensiveZonePctg": 0.4243565,
      "offensiveZoneRank": 4,
-     "offensiveZoneLeagueAvg": 0.4165464,
-     "neutralZonePctg": 0.1809972,
-     "neutralZoneRank": 8,
-     "neutralZoneLeagueAvg": 0.1669071,
-     "defensiveZonePctg": 0.3958681,
-     "defensiveZoneRank": 4,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "offensiveZoneLeagueAvg": 0.416204,
+     "neutralZonePctg": 0.1811169,
+     "neutralZoneRank": 9,
+     "neutralZoneLeagueAvg": 0.1675921,
+     "defensiveZonePctg": 0.3945266,
+     "defensiveZoneRank": 3,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
-     "offensiveZonePctg": 0.4180056,
+     "offensiveZonePctg": 0.4185529,
      "offensiveZoneRank": 4,
-     "offensiveZoneLeagueAvg": 0.4146198,
-     "neutralZonePctg": 0.1872134,
-     "neutralZoneRank": 7,
-     "neutralZoneLeagueAvg": 0.1707604,
-     "defensiveZonePctg": 0.394781,
-     "defensiveZoneRank": 4,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "offensiveZoneLeagueAvg": 0.4137919,
+     "neutralZonePctg": 0.187696,
+     "neutralZoneRank": 6,
+     "neutralZoneLeagueAvg": 0.1724161,
+     "defensiveZonePctg": 0.3937511,
+     "defensiveZoneRank": 3,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
-     "offensiveZonePctg": 0.6121248,
+     "offensiveZonePctg": 0.6136546,
      "offensiveZoneRank": 5,
-     "offensiveZoneLeagueAvg": 0.5087829,
-     "neutralZonePctg": 0.1433824,
-     "neutralZoneRank": 20,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.2444928,
+     "offensiveZoneLeagueAvg": 0.6079296,
+     "neutralZonePctg": 0.1416435,
+     "neutralZoneRank": 22,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.2447019,
      "defensiveZoneRank": 3,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
-     "offensiveZonePctg": 0.2699088,
-     "offensiveZoneRank": 13,
-     "offensiveZoneLeagueAvg": 0.3425384,
-     "neutralZonePctg": 0.1580571,
-     "neutralZoneRank": 4,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.5720341,
-     "defensiveZoneRank": 8,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "offensiveZonePctg": 0.2746987,
+     "offensiveZoneRank": 11,
+     "offensiveZoneLeagueAvg": 0.2584317,
+     "neutralZonePctg": 0.1576514,
+     "neutralZoneRank": 6,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.5676499,
+     "defensiveZoneRank": 6,
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
     "shotAttemptsOver90": {
-     "value": 31,
+     "value": 32,
      "rank": 6,
      "leagueAvg": null
     },
@@ -2414,9 +2414,9 @@
      "leagueAvg": 156.5992
     },
     "burstsOver20": {
-     "value": 862,
+     "value": 884,
      "rank": 5,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 64,
@@ -2429,25 +2429,18 @@
      "leagueAvg": 37.7399
     },
     "total": {
-     "value": 2360.2285,
-     "rank": 23,
-     "leagueAvg": 2423.7393
+     "value": 2434.9684,
+     "rank": 20,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": 8.875,
+    "shotAttemptDifferential": 8.969697,
     "shotAttemptDifferentialRank": 4,
-    "sogDifferential": 4.40625,
+    "sogDifferential": 4.393939,
     "sogDifferentialRank": 3
    },
    "last10": [
-    {
-     "id": "2026020356",
-     "date": "2026-11-19",
-     "home": "COL",
-     "away": "ANA",
-     "km": 71.594
-    },
     {
      "id": "2026020397",
      "date": "2026-11-25",
@@ -2510,6 +2503,13 @@
      "home": "COL",
      "away": "WSH",
      "km": 74.6393
+    },
+    {
+     "id": "2026020534",
+     "date": "2026-12-14",
+     "home": "COL",
+     "away": "UTA",
+     "km": 74.7434
     }
    ]
   },
@@ -2523,47 +2523,47 @@
    "shots": {
     "all": {
      "shots": 822,
-     "shotsRank": 29,
-     "shotsLeagueAvg": 906.0625,
+     "shotsRank": 30,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.118,
      "shootingPctgRank": 13,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 97,
-     "goalsRank": 21,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 22,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 259,
      "shotsRank": 17,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.1737,
      "shootingPctgRank": 29,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 45,
      "goalsRank": 24,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 156,
      "shotsRank": 26,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0385,
-     "shootingPctgRank": 17,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgRank": 16,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 6,
-     "goalsRank": 20,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 21,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 231,
-     "shotsRank": 30,
-     "shotsLeagueAvg": 266.4375,
+     "shotsRank": 31,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1212,
      "shootingPctgRank": 20,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 28,
-     "goalsRank": 23,
-     "goalsLeagueAvg": 32.625
+     "goalsRank": 26,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -2577,7 +2577,7 @@
      "sog": 27,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 16
+     "shotsRank": 17
     },
     "Center Point": {
      "sog": 57,
@@ -2595,13 +2595,13 @@
      "sog": 76,
      "goals": 11,
      "shootingPctg": 0.1447,
-     "shotsRank": 24
+     "shotsRank": 26
     },
     "L Circle": {
      "sog": 75,
      "goals": 6,
      "shootingPctg": 0.08,
-     "shotsRank": 29
+     "shotsRank": 30
     },
     "L Corner": {
      "sog": 1,
@@ -2672,47 +2672,47 @@
    "zones": {
     "all": {
      "offensiveZonePctg": 0.4135393,
-     "offensiveZoneRank": 11,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneRank": 10,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.175157,
      "neutralZoneRank": 26,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4113038,
      "defensiveZoneRank": 17,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4102829,
      "offensiveZoneRank": 12,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1816141,
      "neutralZoneRank": 25,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.408103,
-     "defensiveZoneRank": 16,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneRank": 17,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5849575,
      "offensiveZoneRank": 17,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1435105,
      "neutralZoneRank": 19,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2715319,
      "defensiveZoneRank": 18,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.3105324,
      "offensiveZoneRank": 2,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1411426,
      "neutralZoneRank": 19,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5483249,
      "defensiveZoneRank": 3,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -2728,8 +2728,8 @@
     },
     "burstsOver20": {
      "value": 603,
-     "rank": 26,
-     "leagueAvg": 737
+     "rank": 27,
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 26,
@@ -2744,14 +2744,14 @@
     "total": {
      "value": 2255.2846,
      "rank": 30,
-     "leagueAvg": 2423.7393
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
     "shotAttemptDifferential": 1.806452,
     "shotAttemptDifferentialRank": 13,
     "sogDifferential": 2.645161,
-    "sogDifferentialRank": 10
+    "sogDifferentialRank": 11
    },
    "last10": [
     {
@@ -2836,47 +2836,47 @@
    "shots": {
     "all": {
      "shots": 910,
-     "shotsRank": 16,
-     "shotsLeagueAvg": 906.0625,
+     "shotsRank": 18,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.0879,
      "shootingPctgRank": 32,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 80,
      "goalsRank": 31,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 248,
      "shotsRank": 21,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.1532,
      "shootingPctgRank": 31,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 38,
      "goalsRank": 30,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 194,
-     "shotsRank": 14,
-     "shotsLeagueAvg": 183.9688,
+     "shotsRank": 16,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0412,
-     "shootingPctgRank": 13,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgRank": 14,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 8,
-     "goalsRank": 8,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 11,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 256,
      "shotsRank": 20,
-     "shotsLeagueAvg": 266.4375,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.0898,
      "shootingPctgRank": 31,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 23,
      "goalsRank": 31,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -2884,7 +2884,7 @@
      "sog": 7,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 18
+     "shotsRank": 19
     },
     "Beyond Red Line": {
      "sog": 33,
@@ -2896,7 +2896,7 @@
      "sog": 70,
      "goals": 5,
      "shootingPctg": 0.0714,
-     "shotsRank": 12
+     "shotsRank": 13
     },
     "Crease": {
      "sog": 41,
@@ -2938,7 +2938,7 @@
      "sog": 207,
      "goals": 25,
      "shootingPctg": 0.1208,
-     "shotsRank": 25
+     "shotsRank": 27
     },
     "Offensive Neutral Zone": {
      "sog": 23,
@@ -2962,7 +2962,7 @@
      "sog": 75,
      "goals": 7,
      "shootingPctg": 0.0933,
-     "shotsRank": 26
+     "shotsRank": 27
     },
     "R Corner": {
      "sog": 4,
@@ -2980,53 +2980,53 @@
      "sog": 69,
      "goals": 1,
      "shootingPctg": 0.0145,
-     "shotsRank": 8
+     "shotsRank": 9
     }
    },
    "zones": {
     "all": {
      "offensiveZonePctg": 0.4118933,
      "offensiveZoneRank": 13,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1725754,
      "neutralZoneRank": 31,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4155314,
-     "defensiveZoneRank": 25,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneRank": 24,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4091971,
      "offensiveZoneRank": 16,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1791849,
      "neutralZoneRank": 28,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.411618,
-     "defensiveZoneRank": 23,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneRank": 22,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5956767,
-     "offensiveZoneRank": 13,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneRank": 12,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1295961,
      "neutralZoneRank": 31,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2747272,
      "defensiveZoneRank": 19,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2467475,
-     "offensiveZoneRank": 28,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneRank": 29,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1352458,
      "neutralZoneRank": 26,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.6180067,
      "defensiveZoneRank": 29,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -3043,7 +3043,7 @@
     "burstsOver20": {
      "value": 790,
      "rank": 11,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 25,
@@ -3057,13 +3057,13 @@
     },
     "total": {
      "value": 2363.4965,
-     "rank": 22,
-     "leagueAvg": 2423.7393
+     "rank": 23,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": 2.375,
-    "shotAttemptDifferentialRank": 11,
+    "shotAttemptDifferential": 2.40625,
+    "shotAttemptDifferentialRank": 10,
     "sogDifferential": 3.4375,
     "sogDifferentialRank": 5
    },
@@ -3142,55 +3142,55 @@
   },
   "EDM": {
    "id": 22,
-   "gamesPlayed": 35,
+   "gamesPlayed": 36,
    "wins": 24,
-   "losses": 7,
+   "losses": 8,
    "otLosses": 4,
    "points": 52,
    "shots": {
     "all": {
-     "shots": 891,
-     "shotsRank": 19,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.1425,
+     "shots": 911,
+     "shotsRank": 17,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.1405,
      "shootingPctgRank": 1,
-     "shootingPctgLeagueAvg": 0.1148,
-     "goals": 127,
+     "shootingPctgLeagueAvg": 0.1149,
+     "goals": 128,
      "goalsRank": 4,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 238,
+     "shots": 241,
      "shotsRank": 24,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.2731,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.2739,
      "shootingPctgRank": 1,
-     "shootingPctgLeagueAvg": 0.2014,
-     "goals": 65,
-     "goalsRank": 3,
-     "goalsLeagueAvg": 51.6875
+     "shootingPctgLeagueAvg": 0.201,
+     "goals": 66,
+     "goalsRank": 2,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
-     "shots": 207,
-     "shotsRank": 5,
-     "shotsLeagueAvg": 183.9688,
-     "shootingPctg": 0.0386,
-     "shootingPctgRank": 16,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shots": 214,
+     "shotsRank": 4,
+     "shotsLeagueAvg": 185.7188,
+     "shootingPctg": 0.0374,
+     "shootingPctgRank": 19,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 8,
-     "goalsRank": 8,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 11,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 245,
+     "shots": 250,
      "shotsRank": 24,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.1429,
-     "shootingPctgRank": 3,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.14,
+     "shootingPctgRank": 7,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 35,
      "goalsRank": 10,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -3201,16 +3201,16 @@
      "shotsRank": 3
     },
     "Beyond Red Line": {
-     "sog": 32,
+     "sog": 33,
      "goals": 4,
-     "shootingPctg": 0.125,
-     "shotsRank": 4
+     "shootingPctg": 0.1212,
+     "shotsRank": 2
     },
     "Center Point": {
-     "sog": 63,
+     "sog": 65,
      "goals": 4,
-     "shootingPctg": 0.0635,
-     "shotsRank": 19
+     "shootingPctg": 0.0615,
+     "shotsRank": 17
     },
     "Crease": {
      "sog": 33,
@@ -3219,15 +3219,15 @@
      "shotsRank": 14
     },
     "High Slot": {
-     "sog": 77,
+     "sog": 79,
      "goals": 10,
-     "shootingPctg": 0.1299,
-     "shotsRank": 23
+     "shootingPctg": 0.1266,
+     "shotsRank": 24
     },
     "L Circle": {
-     "sog": 84,
+     "sog": 85,
      "goals": 11,
-     "shootingPctg": 0.131,
+     "shootingPctg": 0.1294,
      "shotsRank": 22
     },
     "L Corner": {
@@ -3237,22 +3237,22 @@
      "shotsRank": 2
     },
     "L Net Side": {
-     "sog": 16,
+     "sog": 17,
      "goals": 3,
-     "shootingPctg": 0.1875,
-     "shotsRank": 27
+     "shootingPctg": 0.1765,
+     "shotsRank": 26
     },
     "L Point": {
-     "sog": 63,
+     "sog": 65,
      "goals": 2,
-     "shootingPctg": 0.0317,
-     "shotsRank": 11
+     "shootingPctg": 0.0308,
+     "shotsRank": 9
     },
     "Low Slot": {
-     "sog": 205,
-     "goals": 53,
-     "shootingPctg": 0.2585,
-     "shotsRank": 26
+     "sog": 208,
+     "goals": 54,
+     "shootingPctg": 0.2596,
+     "shotsRank": 25
     },
     "Offensive Neutral Zone": {
      "sog": 24,
@@ -3261,22 +3261,22 @@
      "shotsRank": 8
     },
     "Outside L": {
-     "sog": 48,
+     "sog": 51,
      "goals": 3,
-     "shootingPctg": 0.0625,
-     "shotsRank": 14
+     "shootingPctg": 0.0588,
+     "shotsRank": 12
     },
     "Outside R": {
      "sog": 39,
      "goals": 1,
      "shootingPctg": 0.0256,
-     "shotsRank": 24
+     "shotsRank": 25
     },
     "R Circle": {
-     "sog": 84,
+     "sog": 86,
      "goals": 14,
-     "shootingPctg": 0.1667,
-     "shotsRank": 20
+     "shootingPctg": 0.1628,
+     "shotsRank": 18
     },
     "R Corner": {
      "sog": 1,
@@ -3291,56 +3291,56 @@
      "shotsRank": 11
     },
     "R Point": {
-     "sog": 81,
+     "sog": 84,
      "goals": 2,
-     "shootingPctg": 0.0247,
+     "shootingPctg": 0.0238,
      "shotsRank": 1
     }
    },
    "zones": {
     "all": {
-     "offensiveZonePctg": 0.4179285,
-     "offensiveZoneRank": 7,
-     "offensiveZoneLeagueAvg": 0.4165464,
-     "neutralZonePctg": 0.1740686,
-     "neutralZoneRank": 28,
-     "neutralZoneLeagueAvg": 0.1669071,
-     "defensiveZonePctg": 0.4080029,
-     "defensiveZoneRank": 10,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "offensiveZonePctg": 0.4200261,
+     "offensiveZoneRank": 5,
+     "offensiveZoneLeagueAvg": 0.416204,
+     "neutralZonePctg": 0.1735115,
+     "neutralZoneRank": 29,
+     "neutralZoneLeagueAvg": 0.1675921,
+     "defensiveZonePctg": 0.4064624,
+     "defensiveZoneRank": 9,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
-     "offensiveZonePctg": 0.4122723,
-     "offensiveZoneRank": 10,
-     "offensiveZoneLeagueAvg": 0.4146198,
-     "neutralZonePctg": 0.1781308,
+     "offensiveZonePctg": 0.4148245,
+     "offensiveZoneRank": 7,
+     "offensiveZoneLeagueAvg": 0.4137919,
+     "neutralZonePctg": 0.1775177,
      "neutralZoneRank": 30,
-     "neutralZoneLeagueAvg": 0.1707604,
-     "defensiveZonePctg": 0.4095968,
-     "defensiveZoneRank": 20,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "neutralZoneLeagueAvg": 0.1724161,
+     "defensiveZonePctg": 0.4076578,
+     "defensiveZoneRank": 16,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
-     "offensiveZonePctg": 0.6082698,
-     "offensiveZoneRank": 7,
-     "offensiveZoneLeagueAvg": 0.5087829,
-     "neutralZonePctg": 0.141453,
-     "neutralZoneRank": 23,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.2502772,
-     "defensiveZoneRank": 5,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "offensiveZonePctg": 0.6060374,
+     "offensiveZoneRank": 8,
+     "offensiveZoneLeagueAvg": 0.6079296,
+     "neutralZonePctg": 0.1426886,
+     "neutralZoneRank": 21,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.2512739,
+     "defensiveZoneRank": 6,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
-     "offensiveZonePctg": 0.295741,
+     "offensiveZonePctg": 0.2978585,
      "offensiveZoneRank": 3,
-     "offensiveZoneLeagueAvg": 0.3425384,
-     "neutralZonePctg": 0.164143,
-     "neutralZoneRank": 1,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.540116,
+     "offensiveZoneLeagueAvg": 0.2584317,
+     "neutralZonePctg": 0.1627328,
+     "neutralZoneRank": 2,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.5394087,
      "defensiveZoneRank": 2,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -3355,12 +3355,12 @@
      "leagueAvg": 156.5992
     },
     "burstsOver20": {
-     "value": 1146,
+     "value": 1176,
      "rank": 1,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
-     "value": 130,
+     "value": 133,
      "rank": 1,
      "leagueAvg": null
     },
@@ -3370,25 +3370,18 @@
      "leagueAvg": 37.7399
     },
     "total": {
-     "value": 2584.2374,
+     "value": 2655.4722,
      "rank": 2,
-     "leagueAvg": 2423.7393
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": -2.2,
-    "shotAttemptDifferentialRank": 19,
-    "sogDifferential": -1.342857,
+    "shotAttemptDifferential": -1.611111,
+    "shotAttemptDifferentialRank": 18,
+    "sogDifferential": -1.305556,
     "sogDifferentialRank": 18
    },
    "last10": [
-    {
-     "id": "2026020375",
-     "date": "2026-11-22",
-     "home": "STL",
-     "away": "EDM",
-     "km": 78.5087
-    },
     {
      "id": "2026020385",
      "date": "2026-11-24",
@@ -3451,60 +3444,67 @@
      "home": "OTT",
      "away": "EDM",
      "km": 73.1084
+    },
+    {
+     "id": "2026020533",
+     "date": "2026-12-14",
+     "home": "MTL",
+     "away": "EDM",
+     "km": 71.2381
     }
    ]
   },
   "FLA": {
    "id": 13,
-   "gamesPlayed": 33,
+   "gamesPlayed": 34,
    "wins": 20,
    "losses": 10,
-   "otLosses": 3,
-   "points": 43,
+   "otLosses": 4,
+   "points": 44,
    "shots": {
     "all": {
-     "shots": 941,
-     "shotsRank": 9,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.1148,
-     "shootingPctgRank": 17,
-     "shootingPctgLeagueAvg": 0.1148,
-     "goals": 108,
-     "goalsRank": 13,
-     "goalsLeagueAvg": 104.0313
+     "shots": 973,
+     "shotsRank": 8,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.1141,
+     "shootingPctgRank": 18,
+     "shootingPctgLeagueAvg": 0.1149,
+     "goals": 111,
+     "goalsRank": 11,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 281,
-     "shotsRank": 6,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.1993,
-     "shootingPctgRank": 16,
-     "shootingPctgLeagueAvg": 0.2014,
-     "goals": 56,
+     "shots": 288,
+     "shotsRank": 4,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.1979,
+     "shootingPctgRank": 17,
+     "shootingPctgLeagueAvg": 0.201,
+     "goals": 57,
      "goalsRank": 10,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
-     "shots": 174,
-     "shotsRank": 20,
-     "shotsLeagueAvg": 183.9688,
-     "shootingPctg": 0.046,
-     "shootingPctgRank": 11,
-     "shootingPctgLeagueAvg": 0.0389,
-     "goals": 8,
-     "goalsRank": 8,
-     "goalsLeagueAvg": 7.1563
+     "shots": 182,
+     "shotsRank": 19,
+     "shotsLeagueAvg": 185.7188,
+     "shootingPctg": 0.0495,
+     "shootingPctgRank": 8,
+     "shootingPctgLeagueAvg": 0.0397,
+     "goals": 9,
+     "goalsRank": 7,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 261,
-     "shotsRank": 18,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.1379,
-     "shootingPctgRank": 8,
-     "shootingPctgLeagueAvg": 0.1224,
-     "goals": 36,
-     "goalsRank": 9,
-     "goalsLeagueAvg": 32.625
+     "shots": 271,
+     "shotsRank": 14,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.1365,
+     "shootingPctgRank": 9,
+     "shootingPctgLeagueAvg": 0.1227,
+     "goals": 37,
+     "goalsRank": 7,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -3515,33 +3515,33 @@
      "shotsRank": 14
     },
     "Beyond Red Line": {
-     "sog": 27,
+     "sog": 28,
      "goals": 2,
-     "shootingPctg": 0.0741,
-     "shotsRank": 16
+     "shootingPctg": 0.0714,
+     "shotsRank": 15
     },
     "Center Point": {
-     "sog": 70,
-     "goals": 4,
-     "shootingPctg": 0.0571,
-     "shotsRank": 12
+     "sog": 73,
+     "goals": 5,
+     "shootingPctg": 0.0685,
+     "shotsRank": 11
     },
     "Crease": {
-     "sog": 28,
-     "goals": 10,
-     "shootingPctg": 0.3571,
-     "shotsRank": 21
+     "sog": 29,
+     "goals": 11,
+     "shootingPctg": 0.3793,
+     "shotsRank": 19
     },
     "High Slot": {
-     "sog": 75,
-     "goals": 14,
-     "shootingPctg": 0.1867,
-     "shotsRank": 25
+     "sog": 81,
+     "goals": 15,
+     "shootingPctg": 0.1852,
+     "shotsRank": 20
     },
     "L Circle": {
-     "sog": 112,
+     "sog": 114,
      "goals": 17,
-     "shootingPctg": 0.1518,
+     "shootingPctg": 0.1491,
      "shotsRank": 1
     },
     "L Corner": {
@@ -3557,16 +3557,16 @@
      "shotsRank": 24
     },
     "L Point": {
-     "sog": 51,
+     "sog": 55,
      "goals": 3,
-     "shootingPctg": 0.0588,
-     "shotsRank": 22
+     "shootingPctg": 0.0545,
+     "shotsRank": 18
     },
     "Low Slot": {
-     "sog": 253,
+     "sog": 259,
      "goals": 46,
-     "shootingPctg": 0.1818,
-     "shotsRank": 6
+     "shootingPctg": 0.1776,
+     "shotsRank": 4
     },
     "Offensive Neutral Zone": {
      "sog": 26,
@@ -3575,22 +3575,22 @@
      "shotsRank": 6
     },
     "Outside L": {
-     "sog": 63,
+     "sog": 64,
      "goals": 1,
-     "shootingPctg": 0.0159,
+     "shootingPctg": 0.0156,
      "shotsRank": 3
     },
     "Outside R": {
-     "sog": 52,
+     "sog": 56,
      "goals": 1,
-     "shootingPctg": 0.0192,
-     "shotsRank": 7
+     "shootingPctg": 0.0179,
+     "shotsRank": 4
     },
     "R Circle": {
-     "sog": 74,
+     "sog": 76,
      "goals": 5,
-     "shootingPctg": 0.0676,
-     "shotsRank": 28
+     "shootingPctg": 0.0658,
+     "shotsRank": 26
     },
     "R Corner": {
      "sog": 2,
@@ -3599,62 +3599,62 @@
      "shotsRank": 5
     },
     "R Net Side": {
-     "sog": 27,
+     "sog": 28,
      "goals": 0,
      "shootingPctg": 0.0,
      "shotsRank": 6
     },
     "R Point": {
-     "sog": 53,
+     "sog": 54,
      "goals": 1,
-     "shootingPctg": 0.0189,
-     "shotsRank": 19
+     "shootingPctg": 0.0185,
+     "shotsRank": 17
     }
    },
    "zones": {
     "all": {
-     "offensiveZonePctg": 0.4293151,
+     "offensiveZonePctg": 0.4290054,
      "offensiveZoneRank": 2,
-     "offensiveZoneLeagueAvg": 0.4165464,
-     "neutralZonePctg": 0.1763452,
+     "offensiveZoneLeagueAvg": 0.416204,
+     "neutralZonePctg": 0.1766069,
      "neutralZoneRank": 24,
-     "neutralZoneLeagueAvg": 0.1669071,
-     "defensiveZonePctg": 0.3943397,
+     "neutralZoneLeagueAvg": 0.1675921,
+     "defensiveZonePctg": 0.3943877,
      "defensiveZoneRank": 2,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
-     "offensiveZonePctg": 0.4259508,
-     "offensiveZoneRank": 3,
-     "offensiveZoneLeagueAvg": 0.4146198,
-     "neutralZonePctg": 0.1852686,
+     "offensiveZonePctg": 0.4262457,
+     "offensiveZoneRank": 2,
+     "offensiveZoneLeagueAvg": 0.4137919,
+     "neutralZonePctg": 0.1853272,
      "neutralZoneRank": 19,
-     "neutralZoneLeagueAvg": 0.1707604,
-     "defensiveZonePctg": 0.3887807,
+     "neutralZoneLeagueAvg": 0.1724161,
+     "defensiveZonePctg": 0.3884271,
      "defensiveZoneRank": 2,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
-     "offensiveZonePctg": 0.6049639,
-     "offensiveZoneRank": 8,
-     "offensiveZoneLeagueAvg": 0.5087829,
-     "neutralZonePctg": 0.1328032,
-     "neutralZoneRank": 28,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.2622329,
+     "offensiveZonePctg": 0.6060838,
+     "offensiveZoneRank": 7,
+     "offensiveZoneLeagueAvg": 0.6079296,
+     "neutralZonePctg": 0.1321907,
+     "neutralZoneRank": 30,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.2617255,
      "defensiveZoneRank": 13,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
-     "offensiveZonePctg": 0.2836397,
+     "offensiveZonePctg": 0.2815696,
      "offensiveZoneRank": 5,
-     "offensiveZoneLeagueAvg": 0.3425384,
-     "neutralZonePctg": 0.1446466,
-     "neutralZoneRank": 15,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.5717137,
-     "defensiveZoneRank": 7,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "offensiveZoneLeagueAvg": 0.2584317,
+     "neutralZonePctg": 0.1466349,
+     "neutralZoneRank": 14,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.5717955,
+     "defensiveZoneRank": 8,
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -3669,9 +3669,9 @@
      "leagueAvg": 156.5992
     },
     "burstsOver20": {
-     "value": 551,
-     "rank": 32,
-     "leagueAvg": 737
+     "value": 570,
+     "rank": 29,
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 11,
@@ -3684,25 +3684,18 @@
      "leagueAvg": 37.7399
     },
     "total": {
-     "value": 2412.0274,
-     "rank": 19,
-     "leagueAvg": 2423.7393
+     "value": 2489.0656,
+     "rank": 14,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": 6.454545,
-    "shotAttemptDifferentialRank": 6,
-    "sogDifferential": 2.636364,
-    "sogDifferentialRank": 11
+    "shotAttemptDifferential": 6.617647,
+    "shotAttemptDifferentialRank": 5,
+    "sogDifferential": 2.941176,
+    "sogDifferentialRank": 9
    },
    "last10": [
-    {
-     "id": "2026020361",
-     "date": "2026-11-21",
-     "home": "FLA",
-     "away": "BUF",
-     "km": 71.5145
-    },
     {
      "id": "2026020389",
      "date": "2026-11-25",
@@ -3765,6 +3758,13 @@
      "home": "DET",
      "away": "FLA",
      "km": 76.9863
+    },
+    {
+     "id": "2026020532",
+     "date": "2026-12-14",
+     "home": "PHI",
+     "away": "FLA",
+     "km": 77.0418
     }
    ]
   },
@@ -3777,48 +3777,48 @@
    "points": 28,
    "shots": {
     "all": {
-     "shots": 823,
+     "shots": 825,
      "shotsRank": 28,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.1081,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.1079,
      "shootingPctgRank": 24,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 89,
-     "goalsRank": 27,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 28,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 246,
-     "shotsRank": 22,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.1748,
+     "shots": 247,
+     "shotsRank": 23,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.1741,
      "shootingPctgRank": 28,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 43,
      "goalsRank": 28,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 170,
      "shotsRank": 22,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0294,
-     "shootingPctgRank": 23,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgRank": 24,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 5,
-     "goalsRank": 24,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 25,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 234,
+     "shots": 235,
      "shotsRank": 28,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.1111,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.1106,
      "shootingPctgRank": 24,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 26,
-     "goalsRank": 28,
-     "goalsLeagueAvg": 32.625
+     "goalsRank": 29,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -3853,9 +3853,9 @@
      "shotsRank": 32
     },
     "L Circle": {
-     "sog": 75,
+     "sog": 76,
      "goals": 11,
-     "shootingPctg": 0.1467,
+     "shootingPctg": 0.1447,
      "shotsRank": 29
     },
     "L Corner": {
@@ -3868,7 +3868,7 @@
      "sog": 11,
      "goals": 3,
      "shootingPctg": 0.2727,
-     "shotsRank": 31
+     "shotsRank": 32
     },
     "L Point": {
      "sog": 58,
@@ -3877,10 +3877,10 @@
      "shotsRank": 14
     },
     "Low Slot": {
-     "sog": 227,
+     "sog": 228,
      "goals": 41,
-     "shootingPctg": 0.1806,
-     "shotsRank": 15
+     "shootingPctg": 0.1798,
+     "shotsRank": 14
     },
     "Offensive Neutral Zone": {
      "sog": 23,
@@ -3904,7 +3904,7 @@
      "sog": 91,
      "goals": 7,
      "shootingPctg": 0.0769,
-     "shotsRank": 11
+     "shotsRank": 12
     },
     "R Corner": {
      "sog": 0,
@@ -3921,59 +3921,59 @@
      "sog": 53,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 19
+     "shotsRank": 20
     }
    },
    "zones": {
     "all": {
      "offensiveZonePctg": 0.403557,
      "offensiveZoneRank": 25,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1827852,
      "neutralZoneRank": 4,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4136579,
      "defensiveZoneRank": 18,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.3978638,
      "offensiveZoneRank": 27,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1891212,
      "neutralZoneRank": 3,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.413015,
      "defensiveZoneRank": 25,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.6213496,
      "offensiveZoneRank": 3,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1446556,
      "neutralZoneRank": 17,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2339948,
      "defensiveZoneRank": 2,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2522622,
-     "offensiveZoneRank": 24,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneRank": 25,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1506597,
      "neutralZoneRank": 10,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5970781,
      "defensiveZoneRank": 20,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
     "shotAttemptsOver90": {
      "value": 19,
-     "rank": 14,
+     "rank": 15,
      "leagueAvg": null
     },
     "topShotSpeed": {
@@ -3983,8 +3983,8 @@
     },
     "burstsOver20": {
      "value": 608,
-     "rank": 25,
-     "leagueAvg": 737
+     "rank": 26,
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 30,
@@ -3999,13 +3999,13 @@
     "total": {
      "value": 2174.3475,
      "rank": 31,
-     "leagueAvg": 2423.7393
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
     "shotAttemptDifferential": -0.466667,
-    "shotAttemptDifferentialRank": 16,
-    "sogDifferential": -0.866667,
+    "shotAttemptDifferentialRank": 17,
+    "sogDifferential": -0.8,
     "sogDifferentialRank": 17
    },
    "last10": [
@@ -4091,47 +4091,47 @@
    "shots": {
     "all": {
      "shots": 995,
-     "shotsRank": 5,
-     "shotsLeagueAvg": 906.0625,
+     "shotsRank": 6,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1236,
      "shootingPctgRank": 9,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 123,
-     "goalsRank": 5,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 6,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 279,
      "shotsRank": 8,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.2115,
-     "shootingPctgRank": 12,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgRank": 11,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 59,
      "goalsRank": 7,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 205,
      "shotsRank": 7,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0585,
      "shootingPctgRank": 3,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 12,
      "goalsRank": 3,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 251,
      "shotsRank": 23,
-     "shotsLeagueAvg": 266.4375,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1474,
      "shootingPctgRank": 1,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 37,
      "goalsRank": 7,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -4145,7 +4145,7 @@
      "sog": 29,
      "goals": 3,
      "shootingPctg": 0.1034,
-     "shotsRank": 12
+     "shotsRank": 13
     },
     "Center Point": {
      "sog": 78,
@@ -4169,7 +4169,7 @@
      "sog": 86,
      "goals": 10,
      "shootingPctg": 0.1163,
-     "shotsRank": 20
+     "shotsRank": 21
     },
     "L Corner": {
      "sog": 6,
@@ -4181,7 +4181,7 @@
      "sog": 35,
      "goals": 3,
      "shootingPctg": 0.0857,
-     "shotsRank": 2
+     "shotsRank": 4
     },
     "L Point": {
      "sog": 56,
@@ -4193,7 +4193,7 @@
      "sog": 236,
      "goals": 48,
      "shootingPctg": 0.2034,
-     "shotsRank": 10
+     "shotsRank": 12
     },
     "Offensive Neutral Zone": {
      "sog": 35,
@@ -4205,7 +4205,7 @@
      "sog": 54,
      "goals": 1,
      "shootingPctg": 0.0185,
-     "shotsRank": 10
+     "shotsRank": 11
     },
     "Outside R": {
      "sog": 57,
@@ -4217,7 +4217,7 @@
      "sog": 84,
      "goals": 8,
      "shootingPctg": 0.0952,
-     "shotsRank": 20
+     "shotsRank": 22
     },
     "R Corner": {
      "sog": 1,
@@ -4242,46 +4242,46 @@
     "all": {
      "offensiveZonePctg": 0.4174713,
      "offensiveZoneRank": 8,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1741712,
      "neutralZoneRank": 27,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4083575,
-     "defensiveZoneRank": 11,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneRank": 10,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4148119,
-     "offensiveZoneRank": 7,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneRank": 8,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1786816,
      "neutralZoneRank": 29,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4065065,
      "defensiveZoneRank": 14,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5821317,
      "offensiveZoneRank": 18,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1569483,
      "neutralZoneRank": 4,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.26092,
      "defensiveZoneRank": 12,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2581249,
      "offensiveZoneRank": 22,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1434256,
      "neutralZoneRank": 16,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5984495,
      "defensiveZoneRank": 22,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -4297,8 +4297,8 @@
     },
     "burstsOver20": {
      "value": 564,
-     "rank": 29,
-     "leagueAvg": 737
+     "rank": 30,
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 14,
@@ -4312,15 +4312,15 @@
     },
     "total": {
      "value": 2560.0226,
-     "rank": 5,
-     "leagueAvg": 2423.7393
+     "rank": 8,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
     "shotAttemptDifferential": 2.342857,
-    "shotAttemptDifferentialRank": 12,
+    "shotAttemptDifferentialRank": 11,
     "sogDifferential": 2.885714,
-    "sogDifferentialRank": 9
+    "sogDifferentialRank": 10
    },
    "last10": [
     {
@@ -4397,55 +4397,55 @@
   },
   "MTL": {
    "id": 8,
-   "gamesPlayed": 34,
-   "wins": 16,
+   "gamesPlayed": 35,
+   "wins": 17,
    "losses": 12,
    "otLosses": 6,
-   "points": 38,
+   "points": 40,
    "shots": {
     "all": {
-     "shots": 939,
-     "shotsRank": 10,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.1012,
+     "shots": 960,
+     "shotsRank": 9,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.1031,
      "shootingPctgRank": 28,
-     "shootingPctgLeagueAvg": 0.1148,
-     "goals": 95,
-     "goalsRank": 23,
-     "goalsLeagueAvg": 104.0313
+     "shootingPctgLeagueAvg": 0.1149,
+     "goals": 99,
+     "goalsRank": 20,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 239,
-     "shotsRank": 23,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.1967,
-     "shootingPctgRank": 17,
-     "shootingPctgLeagueAvg": 0.2014,
-     "goals": 47,
-     "goalsRank": 20,
-     "goalsLeagueAvg": 51.6875
+     "shots": 248,
+     "shotsRank": 21,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.2016,
+     "shootingPctgRank": 14,
+     "shootingPctgLeagueAvg": 0.201,
+     "goals": 50,
+     "goalsRank": 18,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
-     "shots": 190,
+     "shots": 195,
      "shotsRank": 15,
-     "shotsLeagueAvg": 183.9688,
-     "shootingPctg": 0.0263,
-     "shootingPctgRank": 26,
-     "shootingPctgLeagueAvg": 0.0389,
-     "goals": 5,
-     "goalsRank": 24,
-     "goalsLeagueAvg": 7.1563
+     "shotsLeagueAvg": 185.7188,
+     "shootingPctg": 0.0308,
+     "shootingPctgRank": 23,
+     "shootingPctgLeagueAvg": 0.0397,
+     "goals": 6,
+     "goalsRank": 21,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 268,
-     "shotsRank": 15,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.097,
+     "shots": 273,
+     "shotsRank": 12,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.0952,
      "shootingPctgRank": 29,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 26,
-     "goalsRank": 28,
-     "goalsLeagueAvg": 32.625
+     "goalsRank": 29,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -4462,28 +4462,28 @@
      "shotsRank": 1
     },
     "Center Point": {
-     "sog": 56,
+     "sog": 57,
      "goals": 1,
-     "shootingPctg": 0.0179,
-     "shotsRank": 29
+     "shootingPctg": 0.0175,
+     "shotsRank": 28
     },
     "Crease": {
-     "sog": 31,
+     "sog": 33,
      "goals": 7,
-     "shootingPctg": 0.2258,
-     "shotsRank": 15
+     "shootingPctg": 0.2121,
+     "shotsRank": 14
     },
     "High Slot": {
-     "sog": 78,
+     "sog": 80,
      "goals": 13,
-     "shootingPctg": 0.1667,
-     "shotsRank": 22
+     "shootingPctg": 0.1625,
+     "shotsRank": 23
     },
     "L Circle": {
-     "sog": 99,
+     "sog": 101,
      "goals": 6,
-     "shootingPctg": 0.0606,
-     "shotsRank": 9
+     "shootingPctg": 0.0594,
+     "shotsRank": 8
     },
     "L Corner": {
      "sog": 2,
@@ -4492,28 +4492,28 @@
      "shotsRank": 7
     },
     "L Net Side": {
-     "sog": 35,
+     "sog": 36,
      "goals": 7,
-     "shootingPctg": 0.2,
-     "shotsRank": 2
+     "shootingPctg": 0.1944,
+     "shotsRank": 3
     },
     "L Point": {
-     "sog": 66,
+     "sog": 68,
      "goals": 3,
-     "shootingPctg": 0.0455,
-     "shotsRank": 7
+     "shootingPctg": 0.0441,
+     "shotsRank": 5
     },
     "Low Slot": {
-     "sog": 208,
-     "goals": 40,
-     "shootingPctg": 0.1923,
-     "shotsRank": 24
+     "sog": 215,
+     "goals": 43,
+     "shootingPctg": 0.2,
+     "shotsRank": 20
     },
     "Offensive Neutral Zone": {
      "sog": 19,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 14
+     "shotsRank": 15
     },
     "Outside L": {
      "sog": 59,
@@ -4522,15 +4522,15 @@
      "shotsRank": 6
     },
     "Outside R": {
-     "sog": 52,
+     "sog": 53,
      "goals": 1,
-     "shootingPctg": 0.0192,
-     "shotsRank": 7
+     "shootingPctg": 0.0189,
+     "shotsRank": 9
     },
     "R Circle": {
-     "sog": 91,
+     "sog": 92,
      "goals": 7,
-     "shootingPctg": 0.0769,
+     "shootingPctg": 0.0761,
      "shotsRank": 11
     },
     "R Corner": {
@@ -4543,59 +4543,59 @@
      "sog": 25,
      "goals": 4,
      "shootingPctg": 0.16,
-     "shotsRank": 8
+     "shotsRank": 9
     },
     "R Point": {
-     "sog": 68,
-     "goals": 1,
-     "shootingPctg": 0.0147,
-     "shotsRank": 9
+     "sog": 70,
+     "goals": 2,
+     "shootingPctg": 0.0286,
+     "shotsRank": 7
     }
    },
    "zones": {
     "all": {
-     "offensiveZonePctg": 0.4112926,
-     "offensiveZoneRank": 14,
-     "offensiveZoneLeagueAvg": 0.4165464,
-     "neutralZonePctg": 0.1733627,
+     "offensiveZonePctg": 0.4096097,
+     "offensiveZoneRank": 18,
+     "offensiveZoneLeagueAvg": 0.416204,
+     "neutralZonePctg": 0.1728078,
      "neutralZoneRank": 30,
-     "neutralZoneLeagueAvg": 0.1669071,
-     "defensiveZonePctg": 0.4153447,
-     "defensiveZoneRank": 22,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "neutralZoneLeagueAvg": 0.1675921,
+     "defensiveZonePctg": 0.4175825,
+     "defensiveZoneRank": 25,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
-     "offensiveZonePctg": 0.413318,
-     "offensiveZoneRank": 9,
-     "offensiveZoneLeagueAvg": 0.4146198,
-     "neutralZonePctg": 0.1776729,
+     "offensiveZonePctg": 0.411183,
+     "offensiveZoneRank": 10,
+     "offensiveZoneLeagueAvg": 0.4137919,
+     "neutralZonePctg": 0.1770426,
      "neutralZoneRank": 31,
-     "neutralZoneLeagueAvg": 0.1707604,
-     "defensiveZonePctg": 0.4090091,
-     "defensiveZoneRank": 18,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "neutralZoneLeagueAvg": 0.1724161,
+     "defensiveZonePctg": 0.4117744,
+     "defensiveZoneRank": 23,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
-     "offensiveZonePctg": 0.565131,
-     "offensiveZoneRank": 27,
-     "offensiveZoneLeagueAvg": 0.5087829,
-     "neutralZonePctg": 0.1581278,
-     "neutralZoneRank": 2,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.2767412,
-     "defensiveZoneRank": 21,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "offensiveZonePctg": 0.5633591,
+     "offensiveZoneRank": 28,
+     "offensiveZoneLeagueAvg": 0.6079296,
+     "neutralZonePctg": 0.156841,
+     "neutralZoneRank": 5,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.2797999,
+     "defensiveZoneRank": 24,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
-     "offensiveZonePctg": 0.2669563,
-     "offensiveZoneRank": 14,
-     "offensiveZoneLeagueAvg": 0.3425384,
-     "neutralZonePctg": 0.1491549,
-     "neutralZoneRank": 12,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.5838888,
-     "defensiveZoneRank": 14,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "offensiveZonePctg": 0.267361,
+     "offensiveZoneRank": 13,
+     "offensiveZoneLeagueAvg": 0.2584317,
+     "neutralZonePctg": 0.1499984,
+     "neutralZoneRank": 11,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.5826406,
+     "defensiveZoneRank": 12,
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -4610,12 +4610,12 @@
      "leagueAvg": 156.5992
     },
     "burstsOver20": {
-     "value": 871,
-     "rank": 3,
-     "leagueAvg": 737
+     "value": 890,
+     "rank": 4,
+     "leagueAvg": 744
     },
     "burstsOver22": {
-     "value": 33,
+     "value": 34,
      "rank": 16,
      "leagueAvg": null
     },
@@ -4625,25 +4625,18 @@
      "leagueAvg": 37.7399
     },
     "total": {
-     "value": 2467.3653,
-     "rank": 14,
-     "leagueAvg": 2423.7393
+     "value": 2537.6062,
+     "rank": 10,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": 2.735294,
-    "shotAttemptDifferentialRank": 9,
-    "sogDifferential": 0.941176,
-    "sogDifferentialRank": 13
+    "shotAttemptDifferential": 2.114286,
+    "shotAttemptDifferentialRank": 12,
+    "sogDifferential": 0.942857,
+    "sogDifferentialRank": 12
    },
    "last10": [
-    {
-     "id": "2026020379",
-     "date": "2026-11-23",
-     "home": "MTL",
-     "away": "LAK",
-     "km": 75.7533
-    },
     {
      "id": "2026020397",
      "date": "2026-11-25",
@@ -4706,6 +4699,13 @@
      "home": "CBJ",
      "away": "MTL",
      "km": 71.7944
+    },
+    {
+     "id": "2026020533",
+     "date": "2026-12-14",
+     "home": "MTL",
+     "away": "EDM",
+     "km": 70.2442
     }
    ]
   },
@@ -4720,46 +4720,46 @@
     "all": {
      "shots": 1061,
      "shotsRank": 2,
-     "shotsLeagueAvg": 906.0625,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1291,
      "shootingPctgRank": 4,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 137,
      "goalsRank": 1,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 310,
      "shotsRank": 2,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.2226,
      "shootingPctgRank": 6,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 69,
      "goalsRank": 1,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 213,
-     "shotsRank": 3,
-     "shotsLeagueAvg": 183.9688,
+     "shotsRank": 5,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0469,
-     "shootingPctgRank": 9,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgRank": 10,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 10,
      "goalsRank": 4,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 303,
-     "shotsRank": 4,
-     "shotsLeagueAvg": 266.4375,
+     "shotsRank": 5,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.132,
      "shootingPctgRank": 12,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 40,
-     "goalsRank": 3,
-     "goalsLeagueAvg": 32.625
+     "goalsRank": 4,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -4827,7 +4827,7 @@
      "sog": 19,
      "goals": 1,
      "shootingPctg": 0.0526,
-     "shotsRank": 14
+     "shotsRank": 15
     },
     "Outside L": {
      "sog": 60,
@@ -4857,7 +4857,7 @@
      "sog": 19,
      "goals": 1,
      "shootingPctg": 0.0526,
-     "shotsRank": 18
+     "shotsRank": 19
     },
     "R Point": {
      "sog": 74,
@@ -4869,47 +4869,47 @@
    "zones": {
     "all": {
      "offensiveZonePctg": 0.4099455,
-     "offensiveZoneRank": 17,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneRank": 16,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1798068,
      "neutralZoneRank": 12,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4102477,
      "defensiveZoneRank": 16,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.400427,
      "offensiveZoneRank": 26,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1853459,
      "neutralZoneRank": 18,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4142271,
      "defensiveZoneRank": 26,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.6229171,
      "offensiveZoneRank": 2,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1459207,
      "neutralZoneRank": 15,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2311622,
      "defensiveZoneRank": 1,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2554667,
      "offensiveZoneRank": 23,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1536916,
      "neutralZoneRank": 8,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5908417,
      "defensiveZoneRank": 19,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -4925,12 +4925,12 @@
     },
     "burstsOver20": {
      "value": 743,
-     "rank": 16,
-     "leagueAvg": 737
+     "rank": 17,
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 28,
-     "rank": 22,
+     "rank": 23,
      "leagueAvg": null
     },
     "speedMax": {
@@ -4940,12 +4940,12 @@
     },
     "total": {
      "value": 2450.9071,
-     "rank": 16,
-     "leagueAvg": 2423.7393
+     "rank": 18,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": 11.636364,
+    "shotAttemptDifferential": 11.606061,
     "shotAttemptDifferentialRank": 2,
     "sogDifferential": 6.333333,
     "sogDifferentialRank": 2
@@ -5033,47 +5033,47 @@
    "shots": {
     "all": {
      "shots": 900,
-     "shotsRank": 17,
-     "shotsLeagueAvg": 906.0625,
+     "shotsRank": 19,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1178,
      "shootingPctgRank": 14,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 106,
      "goalsRank": 15,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 259,
      "shotsRank": 17,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.1853,
      "shootingPctgRank": 24,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 48,
-     "goalsRank": 19,
-     "goalsLeagueAvg": 51.6875
+     "goalsRank": 20,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 161,
-     "shotsRank": 24,
-     "shotsLeagueAvg": 183.9688,
+     "shotsRank": 25,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0248,
      "shootingPctgRank": 27,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 4,
      "goalsRank": 27,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 265,
-     "shotsRank": 17,
-     "shotsLeagueAvg": 266.4375,
+     "shotsRank": 18,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1283,
      "shootingPctgRank": 15,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 34,
      "goalsRank": 13,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -5087,7 +5087,7 @@
      "sog": 25,
      "goals": 2,
      "shootingPctg": 0.08,
-     "shotsRank": 21
+     "shotsRank": 22
     },
     "Center Point": {
      "sog": 66,
@@ -5123,13 +5123,13 @@
      "sog": 25,
      "goals": 9,
      "shootingPctg": 0.36,
-     "shotsRank": 13
+     "shotsRank": 14
     },
     "L Point": {
      "sog": 54,
      "goals": 2,
      "shootingPctg": 0.037,
-     "shotsRank": 19
+     "shotsRank": 20
     },
     "Low Slot": {
      "sog": 225,
@@ -5141,19 +5141,19 @@
      "sog": 18,
      "goals": 1,
      "shootingPctg": 0.0556,
-     "shotsRank": 17
+     "shotsRank": 18
     },
     "Outside L": {
      "sog": 58,
      "goals": 2,
      "shootingPctg": 0.0345,
-     "shotsRank": 7
+     "shotsRank": 8
     },
     "Outside R": {
      "sog": 52,
      "goals": 2,
      "shootingPctg": 0.0385,
-     "shotsRank": 7
+     "shotsRank": 11
     },
     "R Circle": {
      "sog": 100,
@@ -5171,7 +5171,7 @@
      "sog": 23,
      "goals": 3,
      "shootingPctg": 0.1304,
-     "shotsRank": 12
+     "shotsRank": 14
     },
     "R Point": {
      "sog": 41,
@@ -5184,46 +5184,46 @@
     "all": {
      "offensiveZonePctg": 0.4084621,
      "offensiveZoneRank": 20,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1827873,
      "neutralZoneRank": 3,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4087507,
-     "defensiveZoneRank": 12,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneRank": 11,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4070349,
      "offensiveZoneRank": 19,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1878193,
      "neutralZoneRank": 5,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4051458,
-     "defensiveZoneRank": 11,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneRank": 12,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5517997,
      "offensiveZoneRank": 30,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.156305,
      "neutralZoneRank": 6,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2918953,
      "defensiveZoneRank": 30,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2648368,
      "offensiveZoneRank": 15,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1524646,
      "neutralZoneRank": 9,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5826986,
-     "defensiveZoneRank": 12,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneRank": 13,
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -5240,7 +5240,7 @@
     "burstsOver20": {
      "value": 793,
      "rank": 10,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 39,
@@ -5254,8 +5254,8 @@
     },
     "total": {
      "value": 2448.5079,
-     "rank": 17,
-     "leagueAvg": 2423.7393
+     "rank": 19,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
@@ -5347,47 +5347,47 @@
    "shots": {
     "all": {
      "shots": 858,
-     "shotsRank": 23,
-     "shotsLeagueAvg": 906.0625,
+     "shotsRank": 24,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1049,
      "shootingPctgRank": 25,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 90,
-     "goalsRank": 26,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 27,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 235,
-     "shotsRank": 26,
-     "shotsLeagueAvg": 256.5938,
+     "shotsRank": 27,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.2,
-     "shootingPctgRank": 14,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgRank": 16,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 47,
-     "goalsRank": 20,
-     "goalsLeagueAvg": 51.6875
+     "goalsRank": 21,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 198,
-     "shotsRank": 11,
-     "shotsLeagueAvg": 183.9688,
+     "shotsRank": 13,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0152,
      "shootingPctgRank": 31,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 3,
      "goalsRank": 30,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 254,
      "shotsRank": 21,
-     "shotsLeagueAvg": 266.4375,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1299,
      "shootingPctgRank": 13,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 33,
      "goalsRank": 15,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -5419,7 +5419,7 @@
      "sog": 99,
      "goals": 21,
      "shootingPctg": 0.2121,
-     "shotsRank": 8
+     "shotsRank": 9
     },
     "L Circle": {
      "sog": 67,
@@ -5448,7 +5448,7 @@
      "sog": 211,
      "goals": 37,
      "shootingPctg": 0.1754,
-     "shotsRank": 21
+     "shotsRank": 22
     },
     "Offensive Neutral Zone": {
      "sog": 10,
@@ -5460,7 +5460,7 @@
      "sog": 43,
      "goals": 1,
      "shootingPctg": 0.0233,
-     "shotsRank": 25
+     "shotsRank": 26
     },
     "Outside R": {
      "sog": 44,
@@ -5472,7 +5472,7 @@
      "sog": 88,
      "goals": 6,
      "shootingPctg": 0.0682,
-     "shotsRank": 14
+     "shotsRank": 16
     },
     "R Corner": {
      "sog": 0,
@@ -5496,46 +5496,46 @@
     "all": {
      "offensiveZonePctg": 0.4132897,
      "offensiveZoneRank": 12,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1819167,
      "neutralZoneRank": 5,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4047936,
      "defensiveZoneRank": 7,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4097554,
      "offensiveZoneRank": 14,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1886468,
      "neutralZoneRank": 4,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4015978,
      "defensiveZoneRank": 8,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5891536,
      "offensiveZoneRank": 15,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1484626,
      "neutralZoneRank": 11,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2623838,
      "defensiveZoneRank": 14,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2877065,
      "offensiveZoneRank": 4,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1394569,
      "neutralZoneRank": 22,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5728366,
      "defensiveZoneRank": 9,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -5551,8 +5551,8 @@
     },
     "burstsOver20": {
      "value": 755,
-     "rank": 13,
-     "leagueAvg": 737
+     "rank": 15,
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 41,
@@ -5566,15 +5566,15 @@
     },
     "total": {
      "value": 2403.2374,
-     "rank": 20,
-     "leagueAvg": 2423.7393
+     "rank": 22,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
     "shotAttemptDifferential": -1.625,
-    "shotAttemptDifferentialRank": 18,
+    "shotAttemptDifferentialRank": 19,
     "sogDifferential": -2.21875,
-    "sogDifferentialRank": 28
+    "sogDifferentialRank": 27
    },
    "last10": [
     {
@@ -5660,46 +5660,46 @@
     "all": {
      "shots": 854,
      "shotsRank": 26,
-     "shotsLeagueAvg": 906.0625,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1101,
      "shootingPctgRank": 21,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 94,
      "goalsRank": 24,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 277,
      "shotsRank": 9,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.1841,
      "shootingPctgRank": 25,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 51,
      "goalsRank": 16,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 182,
      "shotsRank": 19,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0714,
-     "shootingPctgRank": 1,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgRank": 2,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 13,
-     "goalsRank": 1,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 2,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 213,
      "shotsRank": 32,
-     "shotsLeagueAvg": 266.4375,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1033,
      "shootingPctgRank": 27,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 22,
      "goalsRank": 32,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -5713,7 +5713,7 @@
      "sog": 26,
      "goals": 1,
      "shootingPctg": 0.0385,
-     "shotsRank": 19
+     "shotsRank": 20
     },
     "Center Point": {
      "sog": 65,
@@ -5755,13 +5755,13 @@
      "sog": 67,
      "goals": 2,
      "shootingPctg": 0.0299,
-     "shotsRank": 6
+     "shotsRank": 7
     },
     "Low Slot": {
      "sog": 236,
      "goals": 44,
      "shootingPctg": 0.1864,
-     "shotsRank": 10
+     "shotsRank": 12
     },
     "Offensive Neutral Zone": {
      "sog": 17,
@@ -5779,7 +5779,7 @@
      "sog": 54,
      "goals": 1,
      "shootingPctg": 0.0185,
-     "shotsRank": 6
+     "shotsRank": 8
     },
     "R Circle": {
      "sog": 61,
@@ -5809,47 +5809,47 @@
    "zones": {
     "all": {
      "offensiveZonePctg": 0.4109681,
-     "offensiveZoneRank": 16,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneRank": 15,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1735199,
-     "neutralZoneRank": 29,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneRank": 28,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4155121,
-     "defensiveZoneRank": 24,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneRank": 23,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4096538,
      "offensiveZoneRank": 15,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1807325,
      "neutralZoneRank": 26,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4096138,
-     "defensiveZoneRank": 21,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneRank": 19,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.602767,
      "offensiveZoneRank": 9,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.132476,
-     "neutralZoneRank": 30,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneRank": 29,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.264757,
-     "defensiveZoneRank": 15,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneRank": 16,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2617788,
      "offensiveZoneRank": 18,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1397829,
      "neutralZoneRank": 21,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5984383,
      "defensiveZoneRank": 21,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -5866,7 +5866,7 @@
     "burstsOver20": {
      "value": 671,
      "rank": 22,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 32,
@@ -5881,13 +5881,13 @@
     "total": {
      "value": 2344.6027,
      "rank": 24,
-     "leagueAvg": 2423.7393
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
     "shotAttemptDifferential": -4.181818,
-    "shotAttemptDifferentialRank": 24,
-    "sogDifferential": -2.151515,
+    "shotAttemptDifferentialRank": 23,
+    "sogDifferential": -2.181818,
     "sogDifferentialRank": 26
    },
    "last10": [
@@ -5965,55 +5965,55 @@
   },
   "OTT": {
    "id": 9,
-   "gamesPlayed": 35,
+   "gamesPlayed": 36,
    "wins": 22,
    "losses": 9,
-   "otLosses": 4,
-   "points": 48,
+   "otLosses": 5,
+   "points": 49,
    "shots": {
     "all": {
-     "shots": 897,
-     "shotsRank": 18,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.1237,
+     "shots": 918,
+     "shotsRank": 15,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.1242,
      "shootingPctgRank": 8,
-     "shootingPctgLeagueAvg": 0.1148,
-     "goals": 111,
-     "goalsRank": 10,
-     "goalsLeagueAvg": 104.0313
+     "shootingPctgLeagueAvg": 0.1149,
+     "goals": 114,
+     "goalsRank": 9,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 264,
+     "shots": 267,
      "shotsRank": 12,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.2386,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.2397,
      "shootingPctgRank": 4,
-     "shootingPctgLeagueAvg": 0.2014,
-     "goals": 63,
+     "shootingPctgLeagueAvg": 0.201,
+     "goals": 64,
      "goalsRank": 4,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
-     "shots": 155,
-     "shotsRank": 27,
-     "shotsLeagueAvg": 183.9688,
-     "shootingPctg": 0.0387,
-     "shootingPctgRank": 15,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shots": 156,
+     "shotsRank": 26,
+     "shotsLeagueAvg": 185.7188,
+     "shootingPctg": 0.0385,
+     "shootingPctgRank": 16,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 6,
-     "goalsRank": 20,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 21,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 270,
-     "shotsRank": 13,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.1037,
+     "shots": 282,
+     "shotsRank": 9,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.1064,
      "shootingPctgRank": 26,
-     "shootingPctgLeagueAvg": 0.1224,
-     "goals": 28,
-     "goalsRank": 23,
-     "goalsLeagueAvg": 32.625
+     "shootingPctgLeagueAvg": 0.1227,
+     "goals": 30,
+     "goalsRank": 20,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -6024,16 +6024,16 @@
      "shotsRank": 10
     },
     "Beyond Red Line": {
-     "sog": 29,
+     "sog": 30,
      "goals": 4,
-     "shootingPctg": 0.1379,
-     "shotsRank": 12
+     "shootingPctg": 0.1333,
+     "shotsRank": 9
     },
     "Center Point": {
-     "sog": 69,
+     "sog": 70,
      "goals": 3,
-     "shootingPctg": 0.0435,
-     "shotsRank": 14
+     "shootingPctg": 0.0429,
+     "shotsRank": 13
     },
     "Crease": {
      "sog": 46,
@@ -6042,16 +6042,16 @@
      "shotsRank": 1
     },
     "High Slot": {
-     "sog": 96,
-     "goals": 17,
-     "shootingPctg": 0.1771,
-     "shotsRank": 10
+     "sog": 104,
+     "goals": 18,
+     "shootingPctg": 0.1731,
+     "shotsRank": 5
     },
     "L Circle": {
-     "sog": 86,
-     "goals": 3,
-     "shootingPctg": 0.0349,
-     "shotsRank": 20
+     "sog": 88,
+     "goals": 4,
+     "shootingPctg": 0.0455,
+     "shotsRank": 17
     },
     "L Corner": {
      "sog": 2,
@@ -6060,9 +6060,9 @@
      "shotsRank": 7
     },
     "L Net Side": {
-     "sog": 35,
+     "sog": 37,
      "goals": 7,
-     "shootingPctg": 0.2,
+     "shootingPctg": 0.1892,
      "shotsRank": 2
     },
     "L Point": {
@@ -6072,16 +6072,16 @@
      "shotsRank": 29
     },
     "Low Slot": {
-     "sog": 218,
-     "goals": 45,
-     "shootingPctg": 0.2064,
+     "sog": 221,
+     "goals": 46,
+     "shootingPctg": 0.2081,
      "shotsRank": 19
     },
     "Offensive Neutral Zone": {
      "sog": 16,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 24
+     "shotsRank": 25
     },
     "Outside L": {
      "sog": 44,
@@ -6090,16 +6090,16 @@
      "shotsRank": 22
     },
     "Outside R": {
-     "sog": 52,
+     "sog": 53,
      "goals": 1,
-     "shootingPctg": 0.0192,
-     "shotsRank": 7
+     "shootingPctg": 0.0189,
+     "shotsRank": 9
     },
     "R Circle": {
-     "sog": 88,
+     "sog": 90,
      "goals": 8,
-     "shootingPctg": 0.0909,
-     "shotsRank": 14
+     "shootingPctg": 0.0889,
+     "shotsRank": 13
     },
     "R Corner": {
      "sog": 1,
@@ -6108,7 +6108,7 @@
      "shotsRank": 13
     },
     "R Net Side": {
-     "sog": 19,
+     "sog": 20,
      "goals": 0,
      "shootingPctg": 0.0,
      "shotsRank": 18
@@ -6122,48 +6122,48 @@
    },
    "zones": {
     "all": {
-     "offensiveZonePctg": 0.4283918,
+     "offensiveZonePctg": 0.426986,
      "offensiveZoneRank": 3,
-     "offensiveZoneLeagueAvg": 0.4165464,
-     "neutralZonePctg": 0.1763636,
-     "neutralZoneRank": 23,
-     "neutralZoneLeagueAvg": 0.1669071,
-     "defensiveZonePctg": 0.3952447,
-     "defensiveZoneRank": 3,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "offensiveZoneLeagueAvg": 0.416204,
+     "neutralZonePctg": 0.1769526,
+     "neutralZoneRank": 22,
+     "neutralZoneLeagueAvg": 0.1675921,
+     "defensiveZonePctg": 0.3960614,
+     "defensiveZoneRank": 4,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
-     "offensiveZonePctg": 0.4265642,
-     "offensiveZoneRank": 2,
-     "offensiveZoneLeagueAvg": 0.4146198,
-     "neutralZonePctg": 0.1799089,
+     "offensiveZonePctg": 0.4254408,
+     "offensiveZoneRank": 3,
+     "offensiveZoneLeagueAvg": 0.4137919,
+     "neutralZonePctg": 0.1805452,
      "neutralZoneRank": 27,
-     "neutralZoneLeagueAvg": 0.1707604,
-     "defensiveZonePctg": 0.3935269,
-     "defensiveZoneRank": 3,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "neutralZoneLeagueAvg": 0.1724161,
+     "defensiveZonePctg": 0.394014,
+     "defensiveZoneRank": 4,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
-     "offensiveZonePctg": 0.5882282,
+     "offensiveZonePctg": 0.5864292,
      "offensiveZoneRank": 16,
-     "offensiveZoneLeagueAvg": 0.5087829,
-     "neutralZonePctg": 0.157115,
+     "offensiveZoneLeagueAvg": 0.6079296,
+     "neutralZonePctg": 0.1571331,
      "neutralZoneRank": 3,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.2546568,
-     "defensiveZoneRank": 7,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.2564378,
+     "defensiveZoneRank": 8,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
-     "offensiveZonePctg": 0.2703929,
-     "offensiveZoneRank": 12,
-     "offensiveZoneLeagueAvg": 0.3425384,
-     "neutralZonePctg": 0.1626086,
-     "neutralZoneRank": 2,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.5669985,
-     "defensiveZoneRank": 6,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "offensiveZonePctg": 0.2671574,
+     "offensiveZoneRank": 14,
+     "offensiveZoneLeagueAvg": 0.2584317,
+     "neutralZonePctg": 0.1640511,
+     "neutralZoneRank": 1,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.5687915,
+     "defensiveZoneRank": 7,
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -6178,13 +6178,13 @@
      "leagueAvg": 156.5992
     },
     "burstsOver20": {
-     "value": 746,
-     "rank": 14,
-     "leagueAvg": 737
+     "value": 769,
+     "rank": 13,
+     "leagueAvg": 744
     },
     "burstsOver22": {
-     "value": 29,
-     "rank": 20,
+     "value": 30,
+     "rank": 19,
      "leagueAvg": null
     },
     "speedMax": {
@@ -6193,25 +6193,18 @@
      "leagueAvg": 37.7399
     },
     "total": {
-     "value": 2526.2252,
-     "rank": 6,
-     "leagueAvg": 2423.7393
+     "value": 2597.6786,
+     "rank": 3,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": 0.771429,
+    "shotAttemptDifferential": 0.416667,
     "shotAttemptDifferentialRank": 15,
-    "sogDifferential": -0.571429,
+    "sogDifferential": -0.5,
     "sogDifferentialRank": 15
    },
    "last10": [
-    {
-     "id": "2026020389",
-     "date": "2026-11-25",
-     "home": "FLA",
-     "away": "OTT",
-     "km": 69.8277
-    },
     {
      "id": "2026020404",
      "date": "2026-11-27",
@@ -6274,60 +6267,67 @@
      "home": "OTT",
      "away": "EDM",
      "km": 74.137
+    },
+    {
+     "id": "2026020531",
+     "date": "2026-12-14",
+     "home": "OTT",
+     "away": "BUF",
+     "km": 71.4568
     }
    ]
   },
   "PHI": {
    "id": 4,
-   "gamesPlayed": 34,
-   "wins": 11,
+   "gamesPlayed": 35,
+   "wins": 12,
    "losses": 17,
    "otLosses": 6,
-   "points": 28,
+   "points": 30,
    "shots": {
     "all": {
-     "shots": 856,
-     "shotsRank": 25,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.1028,
+     "shots": 875,
+     "shotsRank": 22,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.104,
      "shootingPctgRank": 27,
-     "shootingPctgLeagueAvg": 0.1148,
-     "goals": 88,
-     "goalsRank": 28,
-     "goalsLeagueAvg": 104.0313
+     "shootingPctgLeagueAvg": 0.1149,
+     "goals": 91,
+     "goalsRank": 26,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 235,
-     "shotsRank": 26,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.1915,
+     "shots": 239,
+     "shotsRank": 25,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.1883,
      "shootingPctgRank": 22,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 45,
      "goalsRank": 24,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
-     "shots": 161,
+     "shots": 165,
      "shotsRank": 24,
-     "shotsLeagueAvg": 183.9688,
-     "shootingPctg": 0.0248,
-     "shootingPctgRank": 27,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shotsLeagueAvg": 185.7188,
+     "shootingPctg": 0.0242,
+     "shootingPctgRank": 28,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 4,
      "goalsRank": 27,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 259,
+     "shots": 264,
      "shotsRank": 19,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.1042,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.1098,
      "shootingPctgRank": 25,
-     "shootingPctgLeagueAvg": 0.1224,
-     "goals": 27,
-     "goalsRank": 27,
-     "goalsLeagueAvg": 32.625
+     "shootingPctgLeagueAvg": 0.1227,
+     "goals": 29,
+     "goalsRank": 22,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -6344,27 +6344,27 @@
      "shotsRank": 32
     },
     "Center Point": {
-     "sog": 63,
+     "sog": 65,
      "goals": 1,
-     "shootingPctg": 0.0159,
-     "shotsRank": 19
+     "shootingPctg": 0.0154,
+     "shotsRank": 17
     },
     "Crease": {
      "sog": 31,
      "goals": 12,
      "shootingPctg": 0.3871,
-     "shotsRank": 15
+     "shotsRank": 17
     },
     "High Slot": {
-     "sog": 84,
-     "goals": 12,
-     "shootingPctg": 0.1429,
-     "shotsRank": 19
+     "sog": 85,
+     "goals": 13,
+     "shootingPctg": 0.1529,
+     "shotsRank": 18
     },
     "L Circle": {
-     "sog": 91,
+     "sog": 93,
      "goals": 8,
-     "shootingPctg": 0.0879,
+     "shootingPctg": 0.086,
      "shotsRank": 13
     },
     "L Corner": {
@@ -6374,46 +6374,46 @@
      "shotsRank": 15
     },
     "L Net Side": {
-     "sog": 29,
+     "sog": 30,
      "goals": 2,
-     "shootingPctg": 0.069,
+     "shootingPctg": 0.0667,
      "shotsRank": 6
     },
     "L Point": {
-     "sog": 51,
+     "sog": 52,
      "goals": 1,
-     "shootingPctg": 0.0196,
+     "shootingPctg": 0.0192,
      "shotsRank": 22
     },
     "Low Slot": {
-     "sog": 204,
+     "sog": 208,
      "goals": 33,
-     "shootingPctg": 0.1618,
-     "shotsRank": 27
+     "shootingPctg": 0.1587,
+     "shotsRank": 25
     },
     "Offensive Neutral Zone": {
-     "sog": 25,
+     "sog": 26,
      "goals": 1,
-     "shootingPctg": 0.04,
-     "shotsRank": 7
+     "shootingPctg": 0.0385,
+     "shotsRank": 6
     },
     "Outside L": {
-     "sog": 54,
+     "sog": 55,
      "goals": 1,
-     "shootingPctg": 0.0185,
+     "shootingPctg": 0.0182,
      "shotsRank": 10
     },
     "Outside R": {
-     "sog": 39,
+     "sog": 40,
      "goals": 2,
-     "shootingPctg": 0.0513,
+     "shootingPctg": 0.05,
      "shotsRank": 24
     },
     "R Circle": {
-     "sog": 84,
-     "goals": 7,
-     "shootingPctg": 0.0833,
-     "shotsRank": 20
+     "sog": 86,
+     "goals": 8,
+     "shootingPctg": 0.093,
+     "shotsRank": 18
     },
     "R Corner": {
      "sog": 1,
@@ -6422,68 +6422,68 @@
      "shotsRank": 13
     },
     "R Net Side": {
-     "sog": 25,
-     "goals": 4,
-     "shootingPctg": 0.16,
-     "shotsRank": 8
+     "sog": 27,
+     "goals": 5,
+     "shootingPctg": 0.1852,
+     "shotsRank": 7
     },
     "R Point": {
-     "sog": 47,
+     "sog": 48,
      "goals": 2,
-     "shootingPctg": 0.0426,
-     "shotsRank": 28
+     "shootingPctg": 0.0417,
+     "shotsRank": 27
     }
    },
    "zones": {
     "all": {
-     "offensiveZonePctg": 0.3961439,
-     "offensiveZoneRank": 28,
-     "offensiveZoneLeagueAvg": 0.4165464,
-     "neutralZonePctg": 0.1768251,
+     "offensiveZonePctg": 0.3961361,
+     "offensiveZoneRank": 29,
+     "offensiveZoneLeagueAvg": 0.416204,
+     "neutralZonePctg": 0.177066,
      "neutralZoneRank": 21,
-     "neutralZoneLeagueAvg": 0.1669071,
-     "defensiveZonePctg": 0.4270309,
+     "neutralZoneLeagueAvg": 0.1675921,
+     "defensiveZonePctg": 0.4267979,
      "defensiveZoneRank": 30,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
-     "offensiveZonePctg": 0.3902099,
-     "offensiveZoneRank": 29,
-     "offensiveZoneLeagueAvg": 0.4146198,
-     "neutralZonePctg": 0.1834386,
+     "offensiveZonePctg": 0.3898319,
+     "offensiveZoneRank": 30,
+     "offensiveZoneLeagueAvg": 0.4137919,
+     "neutralZonePctg": 0.1835504,
      "neutralZoneRank": 24,
-     "neutralZoneLeagueAvg": 0.1707604,
-     "defensiveZonePctg": 0.4263515,
+     "neutralZoneLeagueAvg": 0.1724161,
+     "defensiveZonePctg": 0.4266176,
      "defensiveZoneRank": 30,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
-     "offensiveZonePctg": 0.5643451,
-     "offensiveZoneRank": 28,
-     "offensiveZoneLeagueAvg": 0.5087829,
-     "neutralZonePctg": 0.1511016,
-     "neutralZoneRank": 9,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.2845533,
-     "defensiveZoneRank": 27,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "offensiveZonePctg": 0.5647414,
+     "offensiveZoneRank": 27,
+     "offensiveZoneLeagueAvg": 0.6079296,
+     "neutralZonePctg": 0.1530284,
+     "neutralZoneRank": 7,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.2822303,
+     "defensiveZoneRank": 25,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
-     "offensiveZonePctg": 0.278199,
+     "offensiveZonePctg": 0.2774082,
      "offensiveZoneRank": 7,
-     "offensiveZoneLeagueAvg": 0.3425384,
-     "neutralZonePctg": 0.1344002,
-     "neutralZoneRank": 29,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.5874008,
+     "offensiveZoneLeagueAvg": 0.2584317,
+     "neutralZonePctg": 0.1336598,
+     "neutralZoneRank": 31,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.588932,
      "defensiveZoneRank": 16,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
     "shotAttemptsOver90": {
-     "value": 13,
-     "rank": 23,
+     "value": 14,
+     "rank": 21,
      "leagueAvg": null
     },
     "topShotSpeed": {
@@ -6492,13 +6492,13 @@
      "leagueAvg": 156.5992
     },
     "burstsOver20": {
-     "value": 590,
-     "rank": 27,
-     "leagueAvg": 737
+     "value": 616,
+     "rank": 25,
+     "leagueAvg": 744
     },
     "burstsOver22": {
-     "value": 28,
-     "rank": 22,
+     "value": 29,
+     "rank": 21,
      "leagueAvg": null
     },
     "speedMax": {
@@ -6507,25 +6507,18 @@
      "leagueAvg": 37.7399
     },
     "total": {
-     "value": 2478.3263,
-     "rank": 12,
-     "leagueAvg": 2423.7393
+     "value": 2555.4061,
+     "rank": 9,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": -3.588235,
-    "shotAttemptDifferentialRank": 23,
-    "sogDifferential": -2.0,
-    "sogDifferentialRank": 22
+    "shotAttemptDifferential": -3.857143,
+    "shotAttemptDifferentialRank": 22,
+    "sogDifferential": -2.314286,
+    "sogDifferentialRank": 28
    },
    "last10": [
-    {
-     "id": "2026020348",
-     "date": "2026-11-19",
-     "home": "OTT",
-     "away": "PHI",
-     "km": 69.8269
-    },
     {
      "id": "2026020365",
      "date": "2026-11-21",
@@ -6588,6 +6581,13 @@
      "home": "PHI",
      "away": "CGY",
      "km": 76.0764
+    },
+    {
+     "id": "2026020532",
+     "date": "2026-12-14",
+     "home": "PHI",
+     "away": "FLA",
+     "km": 77.0834
     }
    ]
   },
@@ -6602,46 +6602,46 @@
     "all": {
      "shots": 920,
      "shotsRank": 14,
-     "shotsLeagueAvg": 906.0625,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1043,
      "shootingPctgRank": 26,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 96,
-     "goalsRank": 22,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 23,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 288,
      "shotsRank": 4,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.1771,
      "shootingPctgRank": 27,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 51,
      "goalsRank": 16,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 206,
      "shotsRank": 6,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0291,
-     "shootingPctgRank": 24,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgRank": 25,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 6,
-     "goalsRank": 20,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 21,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 254,
      "shotsRank": 21,
-     "shotsLeagueAvg": 266.4375,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.126,
      "shootingPctgRank": 18,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 32,
      "goalsRank": 17,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -6661,7 +6661,7 @@
      "sog": 84,
      "goals": 4,
      "shootingPctg": 0.0476,
-     "shotsRank": 4
+     "shotsRank": 5
     },
     "Crease": {
      "sog": 29,
@@ -6679,7 +6679,7 @@
      "sog": 87,
      "goals": 8,
      "shootingPctg": 0.092,
-     "shotsRank": 18
+     "shotsRank": 19
     },
     "L Corner": {
      "sog": 2,
@@ -6709,7 +6709,7 @@
      "sog": 18,
      "goals": 1,
      "shootingPctg": 0.0556,
-     "shotsRank": 17
+     "shotsRank": 18
     },
     "Outside L": {
      "sog": 47,
@@ -6752,52 +6752,52 @@
     "all": {
      "offensiveZonePctg": 0.4163034,
      "offensiveZoneRank": 9,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1786148,
      "neutralZoneRank": 18,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4050818,
      "defensiveZoneRank": 8,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4137464,
-     "offensiveZoneRank": 8,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneRank": 9,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1858572,
-     "neutralZoneRank": 16,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneRank": 15,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4003964,
      "defensiveZoneRank": 7,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.6196036,
      "offensiveZoneRank": 4,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1326545,
-     "neutralZoneRank": 29,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneRank": 28,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2477419,
      "defensiveZoneRank": 4,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2437632,
      "offensiveZoneRank": 31,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1374988,
      "neutralZoneRank": 23,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.618738,
      "defensiveZoneRank": 30,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
     "shotAttemptsOver90": {
      "value": 31,
-     "rank": 6,
+     "rank": 7,
      "leagueAvg": null
     },
     "topShotSpeed": {
@@ -6808,7 +6808,7 @@
     "burstsOver20": {
      "value": 802,
      "rank": 8,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 38,
@@ -6822,8 +6822,8 @@
     },
     "total": {
      "value": 2420.3584,
-     "rank": 18,
-     "leagueAvg": 2423.7393
+     "rank": 21,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
@@ -6916,46 +6916,46 @@
     "all": {
      "shots": 742,
      "shotsRank": 32,
-     "shotsLeagueAvg": 906.0625,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1334,
      "shootingPctgRank": 3,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 99,
-     "goalsRank": 19,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 20,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 192,
      "shotsRank": 32,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.2448,
      "shootingPctgRank": 3,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 47,
-     "goalsRank": 20,
-     "goalsLeagueAvg": 51.6875
+     "goalsRank": 21,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 153,
      "shotsRank": 30,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0523,
-     "shootingPctgRank": 6,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgRank": 7,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 8,
-     "goalsRank": 8,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 11,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 235,
-     "shotsRank": 27,
-     "shotsLeagueAvg": 266.4375,
+     "shotsRank": 28,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1404,
      "shootingPctgRank": 6,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 33,
      "goalsRank": 15,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -6987,7 +6987,7 @@
      "sog": 69,
      "goals": 15,
      "shootingPctg": 0.2174,
-     "shotsRank": 30
+     "shotsRank": 31
     },
     "L Circle": {
      "sog": 77,
@@ -7005,7 +7005,7 @@
      "sog": 16,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 27
+     "shotsRank": 28
     },
     "L Point": {
      "sog": 47,
@@ -7035,13 +7035,13 @@
      "sog": 39,
      "goals": 2,
      "shootingPctg": 0.0513,
-     "shotsRank": 24
+     "shotsRank": 25
     },
     "R Circle": {
      "sog": 89,
      "goals": 9,
      "shootingPctg": 0.1011,
-     "shotsRank": 13
+     "shotsRank": 14
     },
     "R Corner": {
      "sog": 1,
@@ -7053,59 +7053,59 @@
      "sog": 19,
      "goals": 5,
      "shootingPctg": 0.2632,
-     "shotsRank": 18
+     "shotsRank": 19
     },
     "R Point": {
      "sog": 53,
      "goals": 4,
      "shootingPctg": 0.0755,
-     "shotsRank": 19
+     "shotsRank": 20
     }
    },
    "zones": {
     "all": {
      "offensiveZonePctg": 0.3847559,
      "offensiveZoneRank": 32,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1767279,
-     "neutralZoneRank": 22,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneRank": 23,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4385162,
      "defensiveZoneRank": 32,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.3786433,
      "offensiveZoneRank": 32,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.183923,
      "neutralZoneRank": 23,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4374337,
      "defensiveZoneRank": 32,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5748384,
      "offensiveZoneRank": 23,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1404743,
-     "neutralZoneRank": 24,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneRank": 25,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2846873,
      "defensiveZoneRank": 28,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2516768,
-     "offensiveZoneRank": 25,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneRank": 26,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1346347,
-     "neutralZoneRank": 28,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneRank": 29,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.6136885,
      "defensiveZoneRank": 26,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -7122,7 +7122,7 @@
     "burstsOver20": {
      "value": 731,
      "rank": 18,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 43,
@@ -7137,7 +7137,7 @@
     "total": {
      "value": 2291.8696,
      "rank": 28,
-     "leagueAvg": 2423.7393
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
@@ -7221,93 +7221,93 @@
   },
   "SJS": {
    "id": 28,
-   "gamesPlayed": 36,
-   "wins": 15,
+   "gamesPlayed": 37,
+   "wins": 16,
    "losses": 18,
    "otLosses": 3,
-   "points": 33,
+   "points": 35,
    "shots": {
     "all": {
-     "shots": 1015,
+     "shots": 1039,
      "shotsRank": 3,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.0966,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.0991,
      "shootingPctgRank": 29,
-     "shootingPctgLeagueAvg": 0.1148,
-     "goals": 98,
-     "goalsRank": 20,
-     "goalsLeagueAvg": 104.0313
+     "shootingPctgLeagueAvg": 0.1149,
+     "goals": 103,
+     "goalsRank": 17,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 265,
+     "shots": 269,
      "shotsRank": 11,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.2,
-     "shootingPctgRank": 14,
-     "shootingPctgLeagueAvg": 0.2014,
-     "goals": 53,
-     "goalsRank": 14,
-     "goalsLeagueAvg": 51.6875
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.2007,
+     "shootingPctgRank": 15,
+     "shootingPctgLeagueAvg": 0.201,
+     "goals": 54,
+     "goalsRank": 13,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
-     "shots": 213,
-     "shotsRank": 3,
-     "shotsLeagueAvg": 183.9688,
-     "shootingPctg": 0.0376,
-     "shootingPctgRank": 19,
-     "shootingPctgLeagueAvg": 0.0389,
-     "goals": 8,
-     "goalsRank": 8,
-     "goalsLeagueAvg": 7.1563
+     "shots": 218,
+     "shotsRank": 2,
+     "shotsLeagueAvg": 185.7188,
+     "shootingPctg": 0.0413,
+     "shootingPctgRank": 13,
+     "shootingPctgLeagueAvg": 0.0397,
+     "goals": 9,
+     "goalsRank": 7,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 339,
+     "shots": 346,
      "shotsRank": 2,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.0826,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.0838,
      "shootingPctgRank": 32,
-     "shootingPctgLeagueAvg": 0.1224,
-     "goals": 28,
-     "goalsRank": 23,
-     "goalsLeagueAvg": 32.625
+     "shootingPctgLeagueAvg": 0.1227,
+     "goals": 29,
+     "goalsRank": 22,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
     "Behind the Net": {
-     "sog": 7,
+     "sog": 8,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 18
+     "shotsRank": 14
     },
     "Beyond Red Line": {
-     "sog": 25,
-     "goals": 2,
-     "shootingPctg": 0.08,
-     "shotsRank": 21
+     "sog": 27,
+     "goals": 3,
+     "shootingPctg": 0.1111,
+     "shotsRank": 17
     },
     "Center Point": {
-     "sog": 60,
+     "sog": 61,
      "goals": 3,
-     "shootingPctg": 0.05,
-     "shotsRank": 25
+     "shootingPctg": 0.0492,
+     "shotsRank": 24
     },
     "Crease": {
-     "sog": 31,
+     "sog": 32,
      "goals": 11,
-     "shootingPctg": 0.3548,
-     "shotsRank": 15
+     "shootingPctg": 0.3438,
+     "shotsRank": 16
     },
     "High Slot": {
-     "sog": 109,
+     "sog": 114,
      "goals": 11,
-     "shootingPctg": 0.1009,
-     "shotsRank": 4
+     "shootingPctg": 0.0965,
+     "shotsRank": 3
     },
     "L Circle": {
-     "sog": 102,
-     "goals": 7,
-     "shootingPctg": 0.0686,
-     "shotsRank": 6
+     "sog": 103,
+     "goals": 8,
+     "shootingPctg": 0.0777,
+     "shotsRank": 7
     },
     "L Corner": {
      "sog": 0,
@@ -7321,39 +7321,39 @@
      "shotsRank": 10
     },
     "L Point": {
-     "sog": 75,
+     "sog": 76,
      "goals": 4,
-     "shootingPctg": 0.0533,
+     "shootingPctg": 0.0526,
      "shotsRank": 2
     },
     "Low Slot": {
-     "sog": 234,
-     "goals": 42,
-     "shootingPctg": 0.1795,
-     "shotsRank": 13
+     "sog": 237,
+     "goals": 43,
+     "shootingPctg": 0.1814,
+     "shotsRank": 11
     },
     "Offensive Neutral Zone": {
-     "sog": 16,
+     "sog": 17,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 24
+     "shotsRank": 21
     },
     "Outside L": {
      "sog": 48,
      "goals": 4,
      "shootingPctg": 0.0833,
-     "shotsRank": 14
+     "shotsRank": 15
     },
     "Outside R": {
-     "sog": 52,
-     "goals": 1,
-     "shootingPctg": 0.0192,
-     "shotsRank": 7
+     "sog": 55,
+     "goals": 2,
+     "shootingPctg": 0.0364,
+     "shotsRank": 5
     },
     "R Circle": {
-     "sog": 128,
+     "sog": 129,
      "goals": 10,
-     "shootingPctg": 0.0781,
+     "shootingPctg": 0.0775,
      "shotsRank": 1
     },
     "R Corner": {
@@ -7363,62 +7363,62 @@
      "shotsRank": 13
     },
     "R Net Side": {
-     "sog": 23,
+     "sog": 24,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 12
+     "shotsRank": 11
     },
     "R Point": {
-     "sog": 78,
-     "goals": 1,
-     "shootingPctg": 0.0128,
+     "sog": 81,
+     "goals": 2,
+     "shootingPctg": 0.0247,
      "shotsRank": 3
     }
    },
    "zones": {
     "all": {
-     "offensiveZonePctg": 0.4098286,
-     "offensiveZoneRank": 18,
-     "offensiveZoneLeagueAvg": 0.4165464,
-     "neutralZonePctg": 0.1760866,
+     "offensiveZonePctg": 0.409359,
+     "offensiveZoneRank": 19,
+     "offensiveZoneLeagueAvg": 0.416204,
+     "neutralZonePctg": 0.1758608,
      "neutralZoneRank": 25,
-     "neutralZoneLeagueAvg": 0.1669071,
-     "defensiveZonePctg": 0.4140848,
-     "defensiveZoneRank": 19,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "neutralZoneLeagueAvg": 0.1675921,
+     "defensiveZonePctg": 0.4147802,
+     "defensiveZoneRank": 21,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
-     "offensiveZonePctg": 0.4049384,
+     "offensiveZonePctg": 0.4044179,
      "offensiveZoneRank": 21,
-     "offensiveZoneLeagueAvg": 0.4146198,
-     "neutralZonePctg": 0.1858921,
-     "neutralZoneRank": 15,
-     "neutralZoneLeagueAvg": 0.1707604,
-     "defensiveZonePctg": 0.4091695,
-     "defensiveZoneRank": 19,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "offensiveZoneLeagueAvg": 0.4137919,
+     "neutralZonePctg": 0.1855096,
+     "neutralZoneRank": 17,
+     "neutralZoneLeagueAvg": 0.1724161,
+     "defensiveZonePctg": 0.4100726,
+     "defensiveZoneRank": 20,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
-     "offensiveZonePctg": 0.6023347,
+     "offensiveZonePctg": 0.6027212,
      "offensiveZoneRank": 10,
-     "offensiveZoneLeagueAvg": 0.5087829,
-     "neutralZonePctg": 0.1404048,
-     "neutralZoneRank": 25,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.2572604,
-     "defensiveZoneRank": 9,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "offensiveZoneLeagueAvg": 0.6079296,
+     "neutralZonePctg": 0.1411715,
+     "neutralZoneRank": 24,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.2561073,
+     "defensiveZoneRank": 7,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
-     "offensiveZonePctg": 0.2466812,
-     "offensiveZoneRank": 29,
-     "offensiveZoneLeagueAvg": 0.3425384,
-     "neutralZonePctg": 0.1226931,
+     "offensiveZonePctg": 0.2482168,
+     "offensiveZoneRank": 28,
+     "offensiveZoneLeagueAvg": 0.2584317,
+     "neutralZonePctg": 0.122033,
      "neutralZoneRank": 32,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.6306257,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.6297502,
      "defensiveZoneRank": 32,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -7433,9 +7433,9 @@
      "leagueAvg": 156.5992
     },
     "burstsOver20": {
-     "value": 819,
+     "value": 838,
      "rank": 7,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 42,
@@ -7448,25 +7448,18 @@
      "leagueAvg": 37.7399
     },
     "total": {
-     "value": 2637.029,
+     "value": 2709.2826,
      "rank": 1,
-     "leagueAvg": 2423.7393
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": -3.527778,
-    "shotAttemptDifferentialRank": 22,
-    "sogDifferential": -2.0,
-    "sogDifferentialRank": 22
+    "shotAttemptDifferential": -4.243243,
+    "shotAttemptDifferentialRank": 24,
+    "sogDifferential": -2.162162,
+    "sogDifferentialRank": 24
    },
    "last10": [
-    {
-     "id": "2026020398",
-     "date": "2026-11-25",
-     "home": "ANA",
-     "away": "SJS",
-     "km": 73.4603
-    },
     {
      "id": "2026020410",
      "date": "2026-11-27",
@@ -7529,6 +7522,13 @@
      "home": "SJS",
      "away": "LAK",
      "km": 72.7043
+    },
+    {
+     "id": "2026020535",
+     "date": "2026-12-14",
+     "home": "SJS",
+     "away": "VAN",
+     "km": 72.257
     }
    ]
   },
@@ -7542,47 +7542,47 @@
    "shots": {
     "all": {
      "shots": 877,
-     "shotsRank": 20,
-     "shotsLeagueAvg": 906.0625,
+     "shotsRank": 21,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1254,
      "shootingPctgRank": 7,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 110,
-     "goalsRank": 11,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 12,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 274,
      "shotsRank": 10,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.2153,
-     "shootingPctgRank": 10,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgRank": 9,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 59,
      "goalsRank": 7,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 140,
      "shotsRank": 31,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0571,
      "shootingPctgRank": 5,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 8,
-     "goalsRank": 8,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 11,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 282,
      "shotsRank": 9,
-     "shotsLeagueAvg": 266.4375,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1135,
      "shootingPctgRank": 23,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 32,
      "goalsRank": 17,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -7602,7 +7602,7 @@
      "sog": 56,
      "goals": 4,
      "shootingPctg": 0.0714,
-     "shotsRank": 29
+     "shotsRank": 30
     },
     "Crease": {
      "sog": 29,
@@ -7614,7 +7614,7 @@
      "sog": 97,
      "goals": 19,
      "shootingPctg": 0.1959,
-     "shotsRank": 9
+     "shotsRank": 10
     },
     "L Circle": {
      "sog": 97,
@@ -7650,7 +7650,7 @@
      "sog": 16,
      "goals": 1,
      "shootingPctg": 0.0625,
-     "shotsRank": 24
+     "shotsRank": 25
     },
     "Outside L": {
      "sog": 56,
@@ -7668,7 +7668,7 @@
      "sog": 88,
      "goals": 8,
      "shootingPctg": 0.0909,
-     "shotsRank": 14
+     "shotsRank": 16
     },
     "R Corner": {
      "sog": 2,
@@ -7693,46 +7693,46 @@
     "all": {
      "offensiveZonePctg": 0.4054718,
      "offensiveZoneRank": 23,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1799243,
      "neutralZoneRank": 11,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4146038,
-     "defensiveZoneRank": 21,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneRank": 20,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4050841,
      "offensiveZoneRank": 20,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1864556,
      "neutralZoneRank": 12,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4084603,
-     "defensiveZoneRank": 17,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneRank": 18,
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5674343,
      "offensiveZoneRank": 26,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1487593,
      "neutralZoneRank": 10,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2838064,
-     "defensiveZoneRank": 26,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneRank": 27,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2598427,
      "offensiveZoneRank": 20,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1371268,
      "neutralZoneRank": 24,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.6030305,
      "defensiveZoneRank": 24,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -7749,11 +7749,11 @@
     "burstsOver20": {
      "value": 649,
      "rank": 24,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 33,
-     "rank": 16,
+     "rank": 17,
      "leagueAvg": null
     },
     "speedMax": {
@@ -7763,12 +7763,12 @@
     },
     "total": {
      "value": 2489.4156,
-     "rank": 11,
-     "leagueAvg": 2423.7393
+     "rank": 13,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": -6.676471,
+    "shotAttemptDifferential": -6.705882,
     "shotAttemptDifferentialRank": 29,
     "sogDifferential": -4.235294,
     "sogDifferentialRank": 29
@@ -7856,47 +7856,47 @@
    "shots": {
     "all": {
      "shots": 912,
-     "shotsRank": 15,
-     "shotsLeagueAvg": 906.0625,
+     "shotsRank": 16,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1118,
      "shootingPctgRank": 20,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 102,
-     "goalsRank": 16,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 18,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 262,
      "shotsRank": 15,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.187,
      "shootingPctgRank": 23,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 49,
-     "goalsRank": 18,
-     "goalsLeagueAvg": 51.6875
+     "goalsRank": 19,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 203,
      "shotsRank": 9,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0394,
-     "shootingPctgRank": 14,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgRank": 15,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 8,
-     "goalsRank": 8,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 11,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 271,
-     "shotsRank": 12,
-     "shotsLeagueAvg": 266.4375,
+     "shotsRank": 14,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1292,
      "shootingPctgRank": 14,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 35,
      "goalsRank": 10,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -7928,13 +7928,13 @@
      "sog": 91,
      "goals": 17,
      "shootingPctg": 0.1868,
-     "shotsRank": 14
+     "shotsRank": 15
     },
     "L Circle": {
      "sog": 87,
      "goals": 11,
      "shootingPctg": 0.1264,
-     "shotsRank": 18
+     "shotsRank": 19
     },
     "L Corner": {
      "sog": 1,
@@ -7958,7 +7958,7 @@
      "sog": 227,
      "goals": 41,
      "shootingPctg": 0.1806,
-     "shotsRank": 15
+     "shotsRank": 16
     },
     "Offensive Neutral Zone": {
      "sog": 12,
@@ -8005,47 +8005,47 @@
    "zones": {
     "all": {
      "offensiveZonePctg": 0.4191804,
-     "offensiveZoneRank": 6,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneRank": 7,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1797168,
      "neutralZoneRank": 13,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4011028,
      "defensiveZoneRank": 6,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4150313,
      "offensiveZoneRank": 5,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1858173,
-     "neutralZoneRank": 17,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneRank": 16,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.3991514,
      "defensiveZoneRank": 6,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5791441,
      "offensiveZoneRank": 20,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1427465,
-     "neutralZoneRank": 21,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneRank": 20,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2781093,
-     "defensiveZoneRank": 23,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneRank": 21,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2621824,
      "offensiveZoneRank": 17,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1548211,
      "neutralZoneRank": 7,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5829965,
-     "defensiveZoneRank": 13,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneRank": 14,
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -8062,11 +8062,11 @@
     "burstsOver20": {
      "value": 788,
      "rank": 12,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 45,
-     "rank": 7,
+     "rank": 8,
      "leagueAvg": null
     },
     "speedMax": {
@@ -8077,11 +8077,11 @@
     "total": {
      "value": 2320.6066,
      "rank": 27,
-     "leagueAvg": 2423.7393
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": 9.9375,
+    "shotAttemptDifferential": 9.96875,
     "shotAttemptDifferentialRank": 3,
     "sogDifferential": 4.1875,
     "sogDifferentialRank": 4
@@ -8168,48 +8168,48 @@
    "points": 29,
    "shots": {
     "all": {
-     "shots": 922,
+     "shots": 924,
      "shotsRank": 13,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.1095,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.1093,
      "shootingPctgRank": 22,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 101,
-     "goalsRank": 17,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 19,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 261,
      "shotsRank": 16,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.2031,
      "shootingPctgRank": 13,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 53,
-     "goalsRank": 14,
-     "goalsLeagueAvg": 51.6875
+     "goalsRank": 15,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 185,
      "shotsRank": 18,
-     "shotsLeagueAvg": 183.9688,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0378,
      "shootingPctgRank": 18,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 7,
      "goalsRank": 17,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 285,
-     "shotsRank": 6,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.1018,
+     "shots": 286,
+     "shotsRank": 7,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.1014,
      "shootingPctgRank": 28,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 29,
-     "goalsRank": 21,
-     "goalsLeagueAvg": 32.625
+     "goalsRank": 22,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -8229,7 +8229,7 @@
      "sog": 72,
      "goals": 3,
      "shootingPctg": 0.0417,
-     "shotsRank": 11
+     "shotsRank": 12
     },
     "Crease": {
      "sog": 21,
@@ -8241,7 +8241,7 @@
      "sog": 100,
      "goals": 14,
      "shootingPctg": 0.14,
-     "shotsRank": 7
+     "shotsRank": 8
     },
     "L Circle": {
      "sog": 97,
@@ -8265,7 +8265,7 @@
      "sog": 53,
      "goals": 2,
      "shootingPctg": 0.0377,
-     "shotsRank": 20
+     "shotsRank": 21
     },
     "Low Slot": {
      "sog": 240,
@@ -8280,21 +8280,21 @@
      "shotsRank": 27
     },
     "Outside L": {
-     "sog": 43,
+     "sog": 44,
      "goals": 2,
-     "shootingPctg": 0.0465,
-     "shotsRank": 25
+     "shootingPctg": 0.0455,
+     "shotsRank": 22
     },
     "Outside R": {
      "sog": 52,
      "goals": 3,
      "shootingPctg": 0.0577,
-     "shotsRank": 7
+     "shotsRank": 11
     },
     "R Circle": {
-     "sog": 88,
+     "sog": 89,
      "goals": 6,
-     "shootingPctg": 0.0682,
+     "shootingPctg": 0.0674,
      "shotsRank": 14
     },
     "R Corner": {
@@ -8307,7 +8307,7 @@
      "sog": 29,
      "goals": 2,
      "shootingPctg": 0.069,
-     "shotsRank": 4
+     "shotsRank": 5
     },
     "R Point": {
      "sog": 60,
@@ -8320,52 +8320,52 @@
     "all": {
      "offensiveZonePctg": 0.4027806,
      "offensiveZoneRank": 26,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1771611,
      "neutralZoneRank": 20,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4200583,
      "defensiveZoneRank": 27,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4007472,
      "offensiveZoneRank": 25,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1848861,
      "neutralZoneRank": 21,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4143667,
      "defensiveZoneRank": 27,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.6096372,
      "offensiveZoneRank": 6,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1338689,
      "neutralZoneRank": 27,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2564939,
-     "defensiveZoneRank": 8,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneRank": 9,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.251307,
      "offensiveZoneRank": 27,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1349995,
      "neutralZoneRank": 27,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.6136935,
      "defensiveZoneRank": 27,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
     "shotAttemptsOver90": {
      "value": 39,
-     "rank": 1,
+     "rank": 2,
      "leagueAvg": null
     },
     "topShotSpeed": {
@@ -8376,7 +8376,7 @@
     "burstsOver20": {
      "value": 794,
      "rank": 9,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 47,
@@ -8390,15 +8390,15 @@
     },
     "total": {
      "value": 2454.5427,
-     "rank": 15,
-     "leagueAvg": 2423.7393
+     "rank": 17,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": -4.352941,
+    "shotAttemptDifferential": -4.323529,
     "shotAttemptDifferentialRank": 26,
-    "sogDifferential": -2.029412,
-    "sogDifferentialRank": 24
+    "sogDifferential": -1.970588,
+    "sogDifferentialRank": 22
    },
    "last10": [
     {
@@ -8475,55 +8475,55 @@
   },
   "UTA": {
    "id": 68,
-   "gamesPlayed": 34,
-   "wins": 18,
+   "gamesPlayed": 35,
+   "wins": 19,
    "losses": 13,
    "otLosses": 3,
-   "points": 39,
+   "points": 41,
    "shots": {
     "all": {
-     "shots": 986,
-     "shotsRank": 6,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.1146,
-     "shootingPctgRank": 18,
-     "shootingPctgLeagueAvg": 0.1148,
-     "goals": 113,
+     "shots": 1004,
+     "shotsRank": 5,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.1155,
+     "shootingPctgRank": 16,
+     "shootingPctgLeagueAvg": 0.1149,
+     "goals": 116,
      "goalsRank": 8,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 285,
-     "shotsRank": 5,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.1965,
-     "shootingPctgRank": 18,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shots": 288,
+     "shotsRank": 4,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.1944,
+     "shootingPctgRank": 20,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 56,
-     "goalsRank": 10,
-     "goalsLeagueAvg": 51.6875
+     "goalsRank": 11,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
-     "shots": 197,
-     "shotsRank": 12,
-     "shotsLeagueAvg": 183.9688,
-     "shootingPctg": 0.066,
-     "shootingPctgRank": 2,
-     "shootingPctgLeagueAvg": 0.0389,
-     "goals": 13,
+     "shots": 201,
+     "shotsRank": 11,
+     "shotsLeagueAvg": 185.7188,
+     "shootingPctg": 0.0746,
+     "shootingPctgRank": 1,
+     "shootingPctgLeagueAvg": 0.0397,
+     "goals": 15,
      "goalsRank": 1,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 284,
-     "shotsRank": 7,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.0915,
+     "shots": 291,
+     "shotsRank": 6,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.0928,
      "shootingPctgRank": 30,
-     "shootingPctgLeagueAvg": 0.1224,
-     "goals": 26,
+     "shootingPctgLeagueAvg": 0.1227,
+     "goals": 27,
      "goalsRank": 28,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -8531,19 +8531,19 @@
      "sog": 7,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 18
+     "shotsRank": 19
     },
     "Beyond Red Line": {
      "sog": 27,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 16
+     "shotsRank": 17
     },
     "Center Point": {
-     "sog": 76,
-     "goals": 9,
-     "shootingPctg": 0.1184,
-     "shotsRank": 10
+     "sog": 77,
+     "goals": 10,
+     "shootingPctg": 0.1299,
+     "shotsRank": 9
     },
     "Crease": {
      "sog": 30,
@@ -8552,16 +8552,16 @@
      "shotsRank": 18
     },
     "High Slot": {
-     "sog": 89,
+     "sog": 92,
      "goals": 11,
-     "shootingPctg": 0.1236,
-     "shotsRank": 15
+     "shootingPctg": 0.1196,
+     "shotsRank": 13
     },
     "L Circle": {
-     "sog": 103,
-     "goals": 9,
-     "shootingPctg": 0.0874,
-     "shotsRank": 5
+     "sog": 106,
+     "goals": 10,
+     "shootingPctg": 0.0943,
+     "shotsRank": 4
     },
     "L Corner": {
      "sog": 2,
@@ -8570,22 +8570,22 @@
      "shotsRank": 7
     },
     "L Net Side": {
-     "sog": 27,
+     "sog": 28,
      "goals": 4,
-     "shootingPctg": 0.1481,
+     "shootingPctg": 0.1429,
      "shotsRank": 8
     },
     "L Point": {
-     "sog": 60,
+     "sog": 61,
      "goals": 1,
-     "shootingPctg": 0.0167,
+     "shootingPctg": 0.0164,
      "shotsRank": 12
     },
     "Low Slot": {
-     "sog": 255,
+     "sog": 258,
      "goals": 43,
-     "shootingPctg": 0.1686,
-     "shotsRank": 5
+     "shootingPctg": 0.1667,
+     "shotsRank": 6
     },
     "Offensive Neutral Zone": {
      "sog": 12,
@@ -8594,22 +8594,22 @@
      "shotsRank": 29
     },
     "Outside L": {
-     "sog": 58,
+     "sog": 59,
      "goals": 4,
-     "shootingPctg": 0.069,
-     "shotsRank": 7
+     "shootingPctg": 0.0678,
+     "shotsRank": 6
     },
     "Outside R": {
-     "sog": 56,
+     "sog": 57,
      "goals": 2,
-     "shootingPctg": 0.0357,
-     "shotsRank": 3
+     "shootingPctg": 0.0351,
+     "shotsRank": 2
     },
     "R Circle": {
-     "sog": 92,
+     "sog": 93,
      "goals": 6,
-     "shootingPctg": 0.0652,
-     "shotsRank": 10
+     "shootingPctg": 0.0645,
+     "shotsRank": 8
     },
     "R Corner": {
      "sog": 2,
@@ -8618,68 +8618,68 @@
      "shotsRank": 5
     },
     "R Net Side": {
-     "sog": 29,
+     "sog": 30,
      "goals": 7,
-     "shootingPctg": 0.2414,
-     "shotsRank": 4
+     "shootingPctg": 0.2333,
+     "shotsRank": 2
     },
     "R Point": {
-     "sog": 61,
-     "goals": 3,
-     "shootingPctg": 0.0492,
-     "shotsRank": 13
+     "sog": 63,
+     "goals": 4,
+     "shootingPctg": 0.0635,
+     "shotsRank": 11
     }
    },
    "zones": {
     "all": {
-     "offensiveZonePctg": 0.4153149,
-     "offensiveZoneRank": 10,
-     "offensiveZoneLeagueAvg": 0.4165464,
-     "neutralZonePctg": 0.1774885,
+     "offensiveZonePctg": 0.4135003,
+     "offensiveZoneRank": 11,
+     "offensiveZoneLeagueAvg": 0.416204,
+     "neutralZonePctg": 0.1777018,
      "neutralZoneRank": 19,
-     "neutralZoneLeagueAvg": 0.1669071,
-     "defensiveZonePctg": 0.4071966,
-     "defensiveZoneRank": 9,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "neutralZoneLeagueAvg": 0.1675921,
+     "defensiveZonePctg": 0.4087979,
+     "defensiveZoneRank": 12,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
-     "offensiveZonePctg": 0.4117673,
+     "offensiveZonePctg": 0.4103772,
      "offensiveZoneRank": 11,
-     "offensiveZoneLeagueAvg": 0.4146198,
-     "neutralZonePctg": 0.1842741,
+     "offensiveZoneLeagueAvg": 0.4137919,
+     "neutralZonePctg": 0.1847944,
      "neutralZoneRank": 22,
-     "neutralZoneLeagueAvg": 0.1707604,
-     "defensiveZonePctg": 0.4039585,
+     "neutralZoneLeagueAvg": 0.1724161,
+     "defensiveZonePctg": 0.4048284,
      "defensiveZoneRank": 10,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
-     "offensiveZonePctg": 0.5989091,
-     "offensiveZoneRank": 11,
-     "offensiveZoneLeagueAvg": 0.5087829,
-     "neutralZonePctg": 0.1362407,
+     "offensiveZonePctg": 0.5936228,
+     "offensiveZoneRank": 13,
+     "offensiveZoneLeagueAvg": 0.6079296,
+     "neutralZonePctg": 0.1366564,
      "neutralZoneRank": 26,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.2648503,
-     "defensiveZoneRank": 16,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.2697208,
+     "defensiveZoneRank": 17,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
-     "offensiveZonePctg": 0.2752668,
-     "offensiveZoneRank": 11,
-     "offensiveZoneLeagueAvg": 0.3425384,
-     "neutralZonePctg": 0.1454497,
-     "neutralZoneRank": 14,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.5792835,
-     "defensiveZoneRank": 10,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "offensiveZonePctg": 0.2739203,
+     "offensiveZoneRank": 12,
+     "offensiveZoneLeagueAvg": 0.2584317,
+     "neutralZonePctg": 0.1435563,
+     "neutralZoneRank": 15,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.5825235,
+     "defensiveZoneRank": 11,
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
     "shotAttemptsOver90": {
-     "value": 19,
-     "rank": 14,
+     "value": 20,
+     "rank": 13,
      "leagueAvg": null
     },
     "topShotSpeed": {
@@ -8688,13 +8688,13 @@
      "leagueAvg": 156.5992
     },
     "burstsOver20": {
-     "value": 868,
-     "rank": 4,
-     "leagueAvg": 737
+     "value": 895,
+     "rank": 3,
+     "leagueAvg": 744
     },
     "burstsOver22": {
-     "value": 45,
-     "rank": 7,
+     "value": 47,
+     "rank": 6,
      "leagueAvg": null
     },
     "speedMax": {
@@ -8703,25 +8703,18 @@
      "leagueAvg": 37.7399
     },
     "total": {
-     "value": 2496.765,
-     "rank": 9,
-     "leagueAvg": 2423.7393
+     "value": 2569.7749,
+     "rank": 7,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": 6.970588,
-    "shotAttemptDifferentialRank": 5,
-    "sogDifferential": 3.205882,
+    "shotAttemptDifferential": 6.371429,
+    "shotAttemptDifferentialRank": 6,
+    "sogDifferential": 3.0,
     "sogDifferentialRank": 8
    },
    "last10": [
-    {
-     "id": "2026020382",
-     "date": "2026-11-23",
-     "home": "WPG",
-     "away": "UTA",
-     "km": 75.9558
-    },
     {
      "id": "2026020396",
      "date": "2026-11-25",
@@ -8784,60 +8777,67 @@
      "home": "CHI",
      "away": "UTA",
      "km": 69.4802
+    },
+    {
+     "id": "2026020534",
+     "date": "2026-12-14",
+     "home": "COL",
+     "away": "UTA",
+     "km": 73.0134
     }
    ]
   },
   "VAN": {
    "id": 23,
-   "gamesPlayed": 35,
+   "gamesPlayed": 36,
    "wins": 7,
-   "losses": 26,
+   "losses": 27,
    "otLosses": 2,
    "points": 16,
    "shots": {
     "all": {
-     "shots": 798,
-     "shotsRank": 30,
-     "shotsLeagueAvg": 906.0625,
-     "shootingPctg": 0.114,
+     "shots": 829,
+     "shotsRank": 27,
+     "shotsLeagueAvg": 913.2813,
+     "shootingPctg": 0.1122,
      "shootingPctgRank": 19,
-     "shootingPctgLeagueAvg": 0.1148,
-     "goals": 91,
+     "shootingPctgLeagueAvg": 0.1149,
+     "goals": 93,
      "goalsRank": 25,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
-     "shots": 218,
-     "shotsRank": 30,
-     "shotsLeagueAvg": 256.5938,
-     "shootingPctg": 0.2156,
-     "shootingPctgRank": 9,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shots": 229,
+     "shotsRank": 28,
+     "shotsLeagueAvg": 258.25,
+     "shootingPctg": 0.2052,
+     "shootingPctgRank": 12,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 47,
-     "goalsRank": 20,
-     "goalsLeagueAvg": 51.6875
+     "goalsRank": 21,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
-     "shots": 189,
-     "shotsRank": 17,
-     "shotsLeagueAvg": 183.9688,
-     "shootingPctg": 0.0317,
-     "shootingPctgRank": 22,
-     "shootingPctgLeagueAvg": 0.0389,
-     "goals": 6,
-     "goalsRank": 20,
-     "goalsLeagueAvg": 7.1563
+     "shots": 200,
+     "shotsRank": 12,
+     "shotsLeagueAvg": 185.7188,
+     "shootingPctg": 0.035,
+     "shootingPctgRank": 21,
+     "shootingPctgLeagueAvg": 0.0397,
+     "goals": 7,
+     "goalsRank": 17,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
-     "shots": 231,
-     "shotsRank": 30,
-     "shotsLeagueAvg": 266.4375,
-     "shootingPctg": 0.1212,
-     "shootingPctgRank": 20,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shots": 237,
+     "shotsRank": 27,
+     "shotsLeagueAvg": 268.6563,
+     "shootingPctg": 0.1181,
+     "shootingPctgRank": 22,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 28,
-     "goalsRank": 23,
-     "goalsLeagueAvg": 32.625
+     "goalsRank": 26,
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -8851,31 +8851,31 @@
      "sog": 26,
      "goals": 1,
      "shootingPctg": 0.0385,
-     "shotsRank": 19
+     "shotsRank": 20
     },
     "Center Point": {
-     "sog": 82,
-     "goals": 3,
-     "shootingPctg": 0.0366,
-     "shotsRank": 5
+     "sog": 88,
+     "goals": 4,
+     "shootingPctg": 0.0455,
+     "shotsRank": 2
     },
     "Crease": {
-     "sog": 26,
+     "sog": 28,
      "goals": 8,
-     "shootingPctg": 0.3077,
-     "shotsRank": 25
+     "shootingPctg": 0.2857,
+     "shotsRank": 22
     },
     "High Slot": {
-     "sog": 69,
+     "sog": 70,
      "goals": 12,
-     "shootingPctg": 0.1739,
+     "shootingPctg": 0.1714,
      "shotsRank": 30
     },
     "L Circle": {
-     "sog": 91,
+     "sog": 92,
      "goals": 6,
-     "shootingPctg": 0.0659,
-     "shotsRank": 13
+     "shootingPctg": 0.0652,
+     "shotsRank": 14
     },
     "L Corner": {
      "sog": 2,
@@ -8884,28 +8884,28 @@
      "shotsRank": 7
     },
     "L Net Side": {
-     "sog": 10,
+     "sog": 12,
      "goals": 2,
-     "shootingPctg": 0.2,
-     "shotsRank": 32
+     "shootingPctg": 0.1667,
+     "shotsRank": 31
     },
     "L Point": {
-     "sog": 50,
+     "sog": 52,
      "goals": 2,
-     "shootingPctg": 0.04,
-     "shotsRank": 24
+     "shootingPctg": 0.0385,
+     "shotsRank": 22
     },
     "Low Slot": {
-     "sog": 192,
+     "sog": 201,
      "goals": 39,
-     "shootingPctg": 0.2031,
+     "shootingPctg": 0.194,
      "shotsRank": 29
     },
     "Offensive Neutral Zone": {
      "sog": 18,
      "goals": 0,
      "shootingPctg": 0.0,
-     "shotsRank": 17
+     "shotsRank": 18
     },
     "Outside L": {
      "sog": 47,
@@ -8914,16 +8914,16 @@
      "shotsRank": 18
     },
     "Outside R": {
-     "sog": 27,
-     "goals": 1,
-     "shootingPctg": 0.037,
+     "sog": 28,
+     "goals": 2,
+     "shootingPctg": 0.0714,
      "shotsRank": 32
     },
     "R Circle": {
-     "sog": 71,
+     "sog": 75,
      "goals": 10,
-     "shootingPctg": 0.1408,
-     "shotsRank": 31
+     "shootingPctg": 0.1333,
+     "shotsRank": 27
     },
     "R Corner": {
      "sog": 2,
@@ -8935,59 +8935,59 @@
      "sog": 19,
      "goals": 3,
      "shootingPctg": 0.1579,
-     "shotsRank": 18
+     "shotsRank": 19
     },
     "R Point": {
-     "sog": 57,
+     "sog": 60,
      "goals": 1,
-     "shootingPctg": 0.0175,
-     "shotsRank": 15
+     "shootingPctg": 0.0167,
+     "shotsRank": 14
     }
    },
    "zones": {
     "all": {
-     "offensiveZonePctg": 0.3957747,
-     "offensiveZoneRank": 29,
-     "offensiveZoneLeagueAvg": 0.4165464,
-     "neutralZonePctg": 0.1709056,
+     "offensiveZonePctg": 0.3969998,
+     "offensiveZoneRank": 28,
+     "offensiveZoneLeagueAvg": 0.416204,
+     "neutralZonePctg": 0.1708143,
      "neutralZoneRank": 32,
-     "neutralZoneLeagueAvg": 0.1669071,
-     "defensiveZonePctg": 0.4333198,
+     "neutralZoneLeagueAvg": 0.1675921,
+     "defensiveZonePctg": 0.4321859,
      "defensiveZoneRank": 31,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
-     "offensiveZonePctg": 0.3898696,
-     "offensiveZoneRank": 30,
-     "offensiveZoneLeagueAvg": 0.4146198,
-     "neutralZonePctg": 0.1771173,
+     "offensiveZonePctg": 0.3913373,
+     "offensiveZoneRank": 29,
+     "offensiveZoneLeagueAvg": 0.4137919,
+     "neutralZonePctg": 0.1769823,
      "neutralZoneRank": 32,
-     "neutralZoneLeagueAvg": 0.1707604,
-     "defensiveZonePctg": 0.433013,
+     "neutralZoneLeagueAvg": 0.1724161,
+     "defensiveZonePctg": 0.4316804,
      "defensiveZoneRank": 31,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
-     "offensiveZonePctg": 0.5794052,
+     "offensiveZonePctg": 0.5797537,
      "offensiveZoneRank": 19,
-     "offensiveZoneLeagueAvg": 0.5087829,
-     "neutralZonePctg": 0.1425797,
-     "neutralZoneRank": 22,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.2780151,
+     "offensiveZoneLeagueAvg": 0.6079296,
+     "neutralZonePctg": 0.1414297,
+     "neutralZoneRank": 23,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.2788165,
      "defensiveZoneRank": 22,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
-     "offensiveZonePctg": 0.2375322,
+     "offensiveZonePctg": 0.2363233,
      "offensiveZoneRank": 32,
-     "offensiveZoneLeagueAvg": 0.3425384,
-     "neutralZonePctg": 0.1335156,
-     "neutralZoneRank": 31,
-     "neutralZoneLeagueAvg": 0.1486787,
-     "defensiveZonePctg": 0.6289522,
+     "offensiveZoneLeagueAvg": 0.2584317,
+     "neutralZonePctg": 0.1346802,
+     "neutralZoneRank": 28,
+     "neutralZoneLeagueAvg": 0.1336388,
+     "defensiveZonePctg": 0.6289965,
      "defensiveZoneRank": 31,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -9002,13 +9002,13 @@
      "leagueAvg": 156.5992
     },
     "burstsOver20": {
-     "value": 739,
-     "rank": 17,
-     "leagueAvg": 737
+     "value": 759,
+     "rank": 14,
+     "leagueAvg": 744
     },
     "burstsOver22": {
-     "value": 37,
-     "rank": 14,
+     "value": 38,
+     "rank": 13,
      "leagueAvg": null
     },
     "speedMax": {
@@ -9017,25 +9017,18 @@
      "leagueAvg": 37.7399
     },
     "total": {
-     "value": 2511.3258,
-     "rank": 7,
-     "leagueAvg": 2423.7393
+     "value": 2584.0138,
+     "rank": 4,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": -8.2,
+    "shotAttemptDifferential": -7.138889,
     "shotAttemptDifferentialRank": 30,
-    "sogDifferential": -7.2,
+    "sogDifferential": -6.833333,
     "sogDifferentialRank": 31
    },
    "last10": [
-    {
-     "id": "2026020377",
-     "date": "2026-11-22",
-     "home": "VAN",
-     "away": "CHI",
-     "km": 70.8247
-    },
     {
      "id": "2026020394",
      "date": "2026-11-25",
@@ -9098,6 +9091,13 @@
      "home": "LAK",
      "away": "VAN",
      "km": 72.3529
+    },
+    {
+     "id": "2026020535",
+     "date": "2026-12-14",
+     "home": "SJS",
+     "away": "VAN",
+     "km": 72.6914
     }
    ]
   },
@@ -9112,46 +9112,46 @@
     "all": {
      "shots": 985,
      "shotsRank": 7,
-     "shotsLeagueAvg": 906.0625,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1188,
      "shootingPctgRank": 11,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 117,
      "goalsRank": 7,
-     "goalsLeagueAvg": 104.0313
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 297,
      "shotsRank": 3,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.2121,
-     "shootingPctgRank": 11,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgRank": 10,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 63,
-     "goalsRank": 4,
-     "goalsLeagueAvg": 51.6875
+     "goalsRank": 5,
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 215,
-     "shotsRank": 2,
-     "shotsLeagueAvg": 183.9688,
+     "shotsRank": 3,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0465,
-     "shootingPctgRank": 10,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgRank": 11,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 10,
      "goalsRank": 4,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 269,
-     "shotsRank": 14,
-     "shotsLeagueAvg": 266.4375,
+     "shotsRank": 16,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1264,
      "shootingPctgRank": 17,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 34,
      "goalsRank": 13,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -9165,13 +9165,13 @@
      "sog": 32,
      "goals": 1,
      "shootingPctg": 0.0313,
-     "shotsRank": 4
+     "shotsRank": 5
     },
     "Center Point": {
      "sog": 86,
      "goals": 4,
      "shootingPctg": 0.0465,
-     "shotsRank": 3
+     "shotsRank": 4
     },
     "Crease": {
      "sog": 34,
@@ -9201,13 +9201,13 @@
      "sog": 25,
      "goals": 1,
      "shootingPctg": 0.04,
-     "shotsRank": 13
+     "shotsRank": 14
     },
     "L Point": {
      "sog": 66,
      "goals": 3,
      "shootingPctg": 0.0455,
-     "shotsRank": 7
+     "shotsRank": 8
     },
     "Low Slot": {
      "sog": 263,
@@ -9219,19 +9219,19 @@
      "sog": 19,
      "goals": 1,
      "shootingPctg": 0.0526,
-     "shotsRank": 14
+     "shotsRank": 15
     },
     "Outside L": {
      "sog": 49,
      "goals": 4,
      "shootingPctg": 0.0816,
-     "shotsRank": 12
+     "shotsRank": 14
     },
     "Outside R": {
      "sog": 51,
      "goals": 1,
      "shootingPctg": 0.0196,
-     "shotsRank": 13
+     "shotsRank": 14
     },
     "R Circle": {
      "sog": 93,
@@ -9261,47 +9261,47 @@
    "zones": {
     "all": {
      "offensiveZonePctg": 0.4195388,
-     "offensiveZoneRank": 5,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneRank": 6,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1803278,
      "neutralZoneRank": 10,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4001334,
      "defensiveZoneRank": 5,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4150222,
      "offensiveZoneRank": 6,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1869054,
-     "neutralZoneRank": 9,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneRank": 10,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.3980724,
      "defensiveZoneRank": 5,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5894151,
      "offensiveZoneRank": 14,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1517205,
-     "neutralZoneRank": 8,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneRank": 9,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2588643,
      "defensiveZoneRank": 11,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2632735,
      "offensiveZoneRank": 16,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1366088,
      "neutralZoneRank": 25,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.6001177,
      "defensiveZoneRank": 23,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -9318,7 +9318,7 @@
     "burstsOver20": {
      "value": 726,
      "rank": 19,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 49,
@@ -9332,13 +9332,13 @@
     },
     "total": {
      "value": 2496.6185,
-     "rank": 10,
-     "leagueAvg": 2423.7393
+     "rank": 12,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
     "shotAttemptDifferential": 2.411765,
-    "shotAttemptDifferentialRank": 10,
+    "shotAttemptDifferentialRank": 9,
     "sogDifferential": 3.235294,
     "sogDifferentialRank": 7
    },
@@ -9426,46 +9426,46 @@
     "all": {
      "shots": 935,
      "shotsRank": 11,
-     "shotsLeagueAvg": 906.0625,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1155,
-     "shootingPctgRank": 16,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgRank": 17,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 108,
-     "goalsRank": 13,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 14,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 280,
      "shotsRank": 7,
-     "shotsLeagueAvg": 256.5938,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.1929,
      "shootingPctgRank": 21,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 54,
      "goalsRank": 13,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 190,
-     "shotsRank": 15,
-     "shotsLeagueAvg": 183.9688,
+     "shotsRank": 17,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0421,
      "shootingPctgRank": 12,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 8,
-     "goalsRank": 8,
-     "goalsLeagueAvg": 7.1563
+     "goalsRank": 11,
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 272,
-     "shotsRank": 11,
-     "shotsLeagueAvg": 266.4375,
+     "shotsRank": 13,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.136,
-     "shootingPctgRank": 9,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgRank": 10,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 37,
      "goalsRank": 7,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -9485,13 +9485,13 @@
      "sog": 64,
      "goals": 3,
      "shootingPctg": 0.0469,
-     "shotsRank": 18
+     "shotsRank": 20
     },
     "Crease": {
      "sog": 28,
      "goals": 3,
      "shootingPctg": 0.1071,
-     "shotsRank": 21
+     "shotsRank": 22
     },
     "High Slot": {
      "sog": 92,
@@ -9561,7 +9561,7 @@
      "sog": 19,
      "goals": 4,
      "shootingPctg": 0.2105,
-     "shotsRank": 18
+     "shotsRank": 19
     },
     "R Point": {
      "sog": 70,
@@ -9574,46 +9574,46 @@
     "all": {
      "offensiveZonePctg": 0.4051996,
      "offensiveZoneRank": 24,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1793871,
      "neutralZoneRank": 14,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4154133,
-     "defensiveZoneRank": 23,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneRank": 22,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4015528,
      "offensiveZoneRank": 24,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1860268,
      "neutralZoneRank": 14,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4124203,
      "defensiveZoneRank": 24,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5710732,
      "offensiveZoneRank": 25,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1453823,
      "neutralZoneRank": 16,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2835445,
-     "defensiveZoneRank": 25,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneRank": 26,
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2796483,
      "offensiveZoneRank": 6,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1341232,
      "neutralZoneRank": 30,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.5862285,
      "defensiveZoneRank": 15,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
@@ -9630,7 +9630,7 @@
     "burstsOver20": {
      "value": 671,
      "rank": 22,
-     "leagueAvg": 737
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 27,
@@ -9644,15 +9644,15 @@
     },
     "total": {
      "value": 2571.6933,
-     "rank": 3,
-     "leagueAvg": 2423.7393
+     "rank": 5,
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
     "shotAttemptDifferential": -6.028571,
     "shotAttemptDifferentialRank": 28,
     "sogDifferential": -2.171429,
-    "sogDifferentialRank": 27
+    "sogDifferentialRank": 25
    },
    "last10": [
     {
@@ -9737,47 +9737,47 @@
    "shots": {
     "all": {
      "shots": 873,
-     "shotsRank": 21,
-     "shotsLeagueAvg": 906.0625,
+     "shotsRank": 23,
+     "shotsLeagueAvg": 913.2813,
      "shootingPctg": 0.1283,
-     "shootingPctgRank": 5,
-     "shootingPctgLeagueAvg": 0.1148,
+     "shootingPctgRank": 6,
+     "shootingPctgLeagueAvg": 0.1149,
      "goals": 112,
-     "goalsRank": 9,
-     "goalsLeagueAvg": 104.0313
+     "goalsRank": 10,
+     "goalsLeagueAvg": 104.9688
     },
     "high": {
      "shots": 225,
-     "shotsRank": 28,
-     "shotsLeagueAvg": 256.5938,
+     "shotsRank": 29,
+     "shotsLeagueAvg": 258.25,
      "shootingPctg": 0.1956,
-     "shootingPctgRank": 19,
-     "shootingPctgLeagueAvg": 0.2014,
+     "shootingPctgRank": 18,
+     "shootingPctgLeagueAvg": 0.201,
      "goals": 44,
      "goalsRank": 27,
-     "goalsLeagueAvg": 51.6875
+     "goalsLeagueAvg": 51.9063
     },
     "long": {
      "shots": 155,
-     "shotsRank": 27,
-     "shotsLeagueAvg": 183.9688,
+     "shotsRank": 28,
+     "shotsLeagueAvg": 185.7188,
      "shootingPctg": 0.0581,
      "shootingPctgRank": 4,
-     "shootingPctgLeagueAvg": 0.0389,
+     "shootingPctgLeagueAvg": 0.0397,
      "goals": 9,
      "goalsRank": 7,
-     "goalsLeagueAvg": 7.1563
+     "goalsLeagueAvg": 7.375
     },
     "mid": {
      "shots": 304,
-     "shotsRank": 3,
-     "shotsLeagueAvg": 266.4375,
+     "shotsRank": 4,
+     "shotsLeagueAvg": 268.6563,
      "shootingPctg": 0.1414,
      "shootingPctgRank": 4,
-     "shootingPctgLeagueAvg": 0.1224,
+     "shootingPctgLeagueAvg": 0.1227,
      "goals": 43,
      "goalsRank": 2,
-     "goalsLeagueAvg": 32.625
+     "goalsLeagueAvg": 32.9688
     }
    },
    "areas": {
@@ -9791,7 +9791,7 @@
      "sog": 25,
      "goals": 1,
      "shootingPctg": 0.04,
-     "shotsRank": 21
+     "shotsRank": 22
     },
     "Center Point": {
      "sog": 62,
@@ -9832,7 +9832,7 @@
      "sog": 52,
      "goals": 2,
      "shootingPctg": 0.0385,
-     "shotsRank": 21
+     "shotsRank": 22
     },
     "Low Slot": {
      "sog": 202,
@@ -9856,7 +9856,7 @@
      "sog": 39,
      "goals": 6,
      "shootingPctg": 0.1538,
-     "shotsRank": 24
+     "shotsRank": 25
     },
     "R Circle": {
      "sog": 94,
@@ -9886,52 +9886,52 @@
     "all": {
      "offensiveZonePctg": 0.4061062,
      "offensiveZoneRank": 21,
-     "offensiveZoneLeagueAvg": 0.4165464,
+     "offensiveZoneLeagueAvg": 0.416204,
      "neutralZonePctg": 0.1793701,
      "neutralZoneRank": 15,
-     "neutralZoneLeagueAvg": 0.1669071,
+     "neutralZoneLeagueAvg": 0.1675921,
      "defensiveZonePctg": 0.4145236,
-     "defensiveZoneRank": 20,
-     "defensiveZoneLeagueAvg": 0.4165464
+     "defensiveZoneRank": 19,
+     "defensiveZoneLeagueAvg": 0.416204
     },
     "es": {
      "offensiveZonePctg": 0.4102732,
      "offensiveZoneRank": 13,
-     "offensiveZoneLeagueAvg": 0.4146198,
+     "offensiveZoneLeagueAvg": 0.4137919,
      "neutralZonePctg": 0.1862969,
      "neutralZoneRank": 13,
-     "neutralZoneLeagueAvg": 0.1707604,
+     "neutralZoneLeagueAvg": 0.1724161,
      "defensiveZonePctg": 0.4034299,
      "defensiveZoneRank": 9,
-     "defensiveZoneLeagueAvg": 0.4146198
+     "defensiveZoneLeagueAvg": 0.4137919
     },
     "pp": {
      "offensiveZonePctg": 0.5515527,
      "offensiveZoneRank": 31,
-     "offensiveZoneLeagueAvg": 0.5087829,
+     "offensiveZoneLeagueAvg": 0.6079296,
      "neutralZonePctg": 0.1520357,
-     "neutralZoneRank": 7,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneRank": 8,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.2964116,
      "defensiveZoneRank": 31,
-     "defensiveZoneLeagueAvg": 0.3425384
+     "defensiveZoneLeagueAvg": 0.2584317
     },
     "pk": {
      "offensiveZonePctg": 0.2439315,
      "offensiveZoneRank": 30,
-     "offensiveZoneLeagueAvg": 0.3425384,
+     "offensiveZoneLeagueAvg": 0.2584317,
      "neutralZonePctg": 0.1398734,
      "neutralZoneRank": 20,
-     "neutralZoneLeagueAvg": 0.1486787,
+     "neutralZoneLeagueAvg": 0.1336388,
      "defensiveZonePctg": 0.6161951,
      "defensiveZoneRank": 28,
-     "defensiveZoneLeagueAvg": 0.5087829
+     "defensiveZoneLeagueAvg": 0.6079296
     }
    },
    "tracking": {
     "shotAttemptsOver90": {
      "value": 13,
-     "rank": 23,
+     "rank": 24,
      "leagueAvg": null
     },
     "topShotSpeed": {
@@ -9941,8 +9941,8 @@
     },
     "burstsOver20": {
      "value": 552,
-     "rank": 31,
-     "leagueAvg": 737
+     "rank": 32,
+     "leagueAvg": 744
     },
     "burstsOver22": {
      "value": 22,
@@ -9957,11 +9957,11 @@
     "total": {
      "value": 2157.1768,
      "rank": 32,
-     "leagueAvg": 2423.7393
+     "leagueAvg": 2446.6705
     }
    },
    "shotDifferential": {
-    "shotAttemptDifferential": 1.333333,
+    "shotAttemptDifferential": 1.366667,
     "shotAttemptDifferentialRank": 14,
     "sogDifferential": 3.333333,
     "sogDifferentialRank": 6
